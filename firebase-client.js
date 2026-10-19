@@ -65,6 +65,21 @@ window.ScoutFirebase = {
         onUser({uid:user.uid,email:user.email,emailVerified:user.emailVerified});
       },
       async reset(email){await authSDK.sendPasswordResetEmail(auth,email);},
+      async changePassword(currentPassword,nextPassword){
+        const user=current();if(!user){const e=new Error('Sign in first.');e.code='auth/no-current-user';throw e;}
+        const policy=await step('password-policy',()=>authSDK.validatePassword(auth,nextPassword));
+        if(!policy.isValid){const e=new Error('Password does not meet the configured policy.');e.code='auth/password-does-not-meet-requirements';throw e;}
+        // Firebase only changes passwords after a recent sign-in, so confirm the current one first.
+        await step('reauthenticate',()=>authSDK.reauthenticateWithCredential(user,authSDK.EmailAuthProvider.credential(user.email,currentPassword)));
+        await step('change-password',()=>authSDK.updatePassword(user,nextPassword));
+      },
+      async deleteAccount(password){
+        const user=current();if(!user){const e=new Error('Sign in first.');e.code='auth/no-current-user';throw e;}
+        await step('reauthenticate',()=>authSDK.reauthenticateWithCredential(user,authSDK.EmailAuthProvider.credential(user.email,password)));
+        // Delete the cloud list before the login; once the login is gone the list could not be reached.
+        if(user.emailVerified)await step('delete-list',()=>dbSDK.deleteDoc(docFor(user.uid)));
+        await step('delete-account',()=>authSDK.deleteUser(user));
+      },
       async logout(){await authSDK.signOut(auth);}
     };
   }

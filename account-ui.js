@@ -5,11 +5,12 @@
   const config=window.STORE_SCOUT_FIREBASE;
   const configured=!!(config?.enabled&&config.apiKey&&config.projectId&&config.authDomain&&config.appId);
   let provider=null,user=null,connection=configured?'connecting':'not-configured',mode='login';
-  let profileDraft=null,profileSaved=false,savedTimer=null;
+  let profileDraft=null,profileSaved=false,savedTimer=null,deleteOpen=false,passwordFeedback='',passwordError=false;
   let sync=null,hooks=null,feedback='',isError=false,busy=false,timer=null,lastStatus='signed-out',pendingUser;
   const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const button=(action,label,cls='secondary')=>`<button class="button ${cls}" data-account-action="${action}">${label}</button>`;
+  const button=(action,label,cls='secondary')=>`<button type="button" class="button ${cls}" data-account-action="${action}">${label}</button>`;
   const current=()=>sync?.snapshot()||{status:'signed-out',dirty:false};
+  const requirementList=()=>`<ul class="password-requirements" id="password-requirements" aria-live="polite">${Core.passwordChecks('').map(check=>`<li data-requirement="${check.id}" class="requirement-missing"><span class="requirement-mark" aria-hidden="true">×</span><span>${check.label}</span><span class="sr-only requirement-status"> — not met</span></li>`).join('')}</ul>`;
   function refresh(){
     const active=document.activeElement,focused=active?.closest?.('#profile-form')?{id:active.id,name:active.name,value:active.value,start:active.selectionStart,end:active.selectionEnd}:null;
     hooks?.onStatus();
@@ -19,10 +20,14 @@
   function errorText(error){
     return Core.authErrorMessage(error,mode);
   }
+  // Signed-in password checks: the email is known, so a bad credential means the current password is wrong.
+  function signedInErrorText(error){
+    return ['auth/invalid-credential','auth/wrong-password'].includes(error?.code)?'Your current password is incorrect.':Core.authErrorMessage(error);
+  }
   async function onUser(next){
     if(!provider){pendingUser=next;return;}
     const previousUid=user?.uid;
-    user=next;profileDraft=null;clearTimeout(timer);feedback='';isError=false;
+    user=next;profileDraft=null;clearTimeout(timer);feedback='';isError=false;deleteOpen=false;passwordFeedback='';passwordError=false;
     if(!user){sync.close();hooks.onState(hooks.getGuest());refresh();return;}
     // Clear all previous account content immediately, including pending undo state.
     if(previousUid!==user.uid||!user.emailVerified){sync.close();hooks.onState(Core.empty());}
@@ -78,17 +83,19 @@
         if(!s.dirty&&s.status!=='conflict')body+=`<div class="account-callout saved-line ${s.status==='ready'?'is-saved':''}"><p><strong>${esc(label())}${s.status==='ready'?'.':''}</strong>${s.status==='ready'?' Sign in on any device to see this list.':''}</p><div class="account-actions">${button('reload','Refresh')}${button('go-list','Go to my list','primary')}</div></div>`;
         else body+=`<div class="account-callout warning"><h3>${esc(label())}</h3><p>${s.status==='conflict'?'Another device changed the cloud list. Your unsaved changes are kept in memory. Download them before loading the newer cloud copy.':'Keep this page open until saving finishes. If a save failed, retry online.'}</p><div class="account-actions">${s.status!=='conflict'?button('retry-save','Save now','primary'):''}${button('reload','Review cloud reload')}${button('export','Download my list')}${button('go-list','Go to my list','primary')}</div></div>`;
         const p=profileDraft||Core.cleanProfile(s.state.profile);
-        body+=`<form id="profile-form" class="account-form profile-form"><div><h2>Profile & appearance</h2><p>Appearance changes show right away. Save to keep them on your account.</p></div><label for="profile-name">Display name</label><input id="profile-name" class="dialog-input" name="name" autocomplete="nickname" maxlength="60" value="${esc(p.name)}" placeholder="What should we call you?"><label for="profile-zip">Shopping ZIP code</label><input id="profile-zip" class="dialog-input" name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" required value="${esc(p.zip)}"><small>Used to find stores near you. Choose exact locations in the Stores tab.</small><fieldset><legend>Appearance</legend><div class="theme-options">${['light','dark','system'].map(mode=>`<label><input type="radio" name="mode" value="${mode}" ${p.mode===mode?'checked':''}>${mode.charAt(0).toUpperCase()+mode.slice(1)}</label>`).join('')}</div></fieldset><fieldset><legend>Accent color</legend><div class="accent-options">${['green','blue','purple','orange','pink'].map(accent=>`<label class="accent-choice" data-color="${accent}"><input type="radio" name="accent" value="${accent}" ${p.accent===accent?'checked':''}><span class="color-dot" aria-hidden="true"></span>${accent.charAt(0).toUpperCase()+accent.slice(1)}</label>`).join('')}</div></fieldset><p id="profile-status" class="${profileSaved?'is-saved':''}" role="status">${profileSaved?'Changes saved.':''}</p><button class="button primary" type="submit">Save changes</button></form>`;
-        body+=`<div class="account-import"><h3>Bring your guest list with you.</h3><p>Copy groceries saved in this browser into this account. This uploads that guest list to Firebase. It leaves the local guest copy intact.</p>${button('import','Copy guest list into account')}</div>`;
+        body+=`<form id="profile-form" class="account-form profile-form"><div><h2>Profile & appearance</h2><p>Appearance changes show right away. Save to keep them on your account.</p></div><label for="profile-name">Display name</label><input id="profile-name" class="dialog-input" name="name" autocomplete="nickname" maxlength="60" value="${esc(p.name)}" placeholder="What should we call you?"><input type="hidden" name="zip" value="${esc(p.zip)}"><div class="closest-stores"><span>Your stores</span>${button('go-stores','Choose your closest stores')}</div><fieldset><legend>Appearance</legend><div class="theme-options">${['light','dark','system'].map(mode=>`<label><input type="radio" name="mode" value="${mode}" ${p.mode===mode?'checked':''}>${mode.charAt(0).toUpperCase()+mode.slice(1)}</label>`).join('')}</div></fieldset><fieldset><legend>Accent color</legend><div class="accent-options">${['green','blue','purple','orange','pink'].map(accent=>`<label class="accent-choice" data-color="${accent}"><input type="radio" name="accent" value="${accent}" ${p.accent===accent?'checked':''}><span class="color-dot" aria-hidden="true"></span>${accent.charAt(0).toUpperCase()+accent.slice(1)}</label>`).join('')}</div></fieldset><p id="profile-status" class="${profileSaved?'is-saved':''}" role="status">${profileSaved?'Changes saved.':''}</p><button class="button primary" type="submit">Save changes</button></form>`;
+        body+=`<form id="password-form" class="account-form password-change-form"><div><h2>Password</h2><p>Enter your current password, then choose a new one.</p></div><label for="current-password">Current password</label><input class="dialog-input" id="current-password" name="current" type="password" autocomplete="current-password" maxlength="128" required><label for="new-password">New password</label><input class="dialog-input" id="new-password" name="next" type="password" autocomplete="new-password" minlength="9" maxlength="128" required>${requirementList()}<label for="confirm-new-password">Confirm new password</label><input class="dialog-input" id="confirm-new-password" name="confirm" type="password" autocomplete="new-password" minlength="9" maxlength="128" required><p class="account-form-status ${passwordError?'error':''}" id="password-status" role="status">${esc(passwordFeedback)}</p><button class="button primary" type="submit" ${busy?'disabled':''}>Change password</button></form>`;
       }
-      body+=`<div class="account-actions end">${button('logout','Sign out')}</div>`;
+      body+=`<div class="account-privacy account-data"><strong>Your data</strong><p>Store Scout keeps your email address in Firebase Authentication, and your grocery list, profile, and chosen store locations in a private Firebase database that only your account can read. Your password is handled by Firebase and never saved by Store Scout. Guest lists stay in this browser. You can delete your account and its cloud data at any time.</p></div>`;
+      if(deleteOpen)body+=`<form id="delete-form" class="account-callout error delete-account-form"><h3>Delete your account?</h3><p>This permanently deletes your Store Scout login and your cloud list. It cannot be undone. Guest lists saved in this browser are not affected.</p><label for="delete-password">Your password</label><input class="dialog-input" id="delete-password" name="password" type="password" autocomplete="current-password" maxlength="128" required><label for="delete-confirm">Type DELETE to confirm</label><input class="dialog-input" id="delete-confirm" name="confirm" autocomplete="off" maxlength="20" required><p class="account-form-status error" id="delete-status" role="status"></p><div class="account-actions">${button('delete-cancel','Cancel')}<button class="button danger" type="submit" ${busy?'disabled':''}>${busy?'Deleting…':'Delete account forever'}</button></div></form>`;
+      body+=`<div class="account-actions end">${button('logout','Sign out')}${deleteOpen?'':button('delete-open','Delete account','danger')}</div>`;
     }else{
       const signup=mode==='signup',reset=mode==='reset';
       body=`<div class="account-tabs" aria-label="Account options">${button('mode-login','Sign in',mode==='login'?'primary':'secondary')}${button('mode-signup','Create account',signup?'primary':'secondary')}</div>
       ${!configured?'<div class="account-callout"><strong>Account setup in progress</strong><p>The Firebase project must be connected before signup or login can work. Your guest list remains available.</p></div>':''}
       <form id="account-form" class="account-form"><label for="account-email">Email address</label><input class="dialog-input" id="account-email" name="email" type="email" autocomplete="username" maxlength="254" required placeholder="you@example.com">
       ${!reset?`<label for="account-password">Password</label><div class="password-field"><input class="dialog-input" id="account-password" name="password" type="password" autocomplete="${signup?'new-password':'current-password'}" ${signup?'minlength="9" maxlength="128"':''} required><button type="button" data-account-action="show-password" aria-label="Show password">Show</button></div>`:''}
-      ${signup?`<ul class="password-requirements" id="password-requirements" aria-live="polite">${Core.passwordChecks('').map(check=>`<li data-requirement="${check.id}" class="requirement-missing"><span class="requirement-mark" aria-hidden="true">×</span><span>${check.label}</span><span class="sr-only requirement-status"> — not met</span></li>`).join('')}</ul><label for="account-confirm">Confirm password</label><input class="dialog-input" id="account-confirm" name="confirm" type="password" autocomplete="new-password" minlength="9" maxlength="128" required>`:''}
+      ${signup?`${requirementList()}<label for="account-confirm">Confirm password</label><input class="dialog-input" id="account-confirm" name="confirm" type="password" autocomplete="new-password" minlength="9" maxlength="128" required>`:''}
       <p class="account-form-status ${isError?'error':''}" id="account-form-status" role="status">${esc(feedback)}</p><button class="button primary full" type="submit" ${!configured||connection!=='connected'||busy?'disabled':''}>${busy?'Please wait…':signup?'Create account':reset?'Send reset email':'Sign in'}</button></form>
       ${!reset?button('mode-reset','Forgot your password?','text-button'):button('mode-login','Back to sign in','text-button')}
       <div class="account-privacy"><strong>Your password stays with Firebase Authentication.</strong><p>Store Scout never saves your password. Firebase securely manages your sign-in state for this tab, so refreshing keeps you signed in. Sign out when finished on a shared device. Closing the tab normally ends the session; browser session-restore features may restore it. Your lists and settings are stored in your account, with no persistent offline list cache.</p></div>`;
@@ -117,6 +124,34 @@
       else message(errorText(error),true);
     }finally{password='';busy=false;refresh();}
   }
+  async function changePassword(form){
+    if(!provider||busy)return;
+    const data=new FormData(form);let currentPassword=String(data.get('current')||''),next=String(data.get('next')||'');const confirmation=String(data.get('confirm')||'');
+    const status=form.querySelector('#password-status');
+    const issues=Core.passwordIssues(next);
+    if(issues.length){status.textContent=issues.join(' · ');status.classList.add('error');return;}
+    if(next!==confirmation){status.textContent='The new passwords do not match.';status.classList.add('error');return;}
+    if(next===currentPassword){status.textContent='Choose a password different from your current one.';status.classList.add('error');return;}
+    form.querySelectorAll('input[type="password"]').forEach(input=>input.value='');
+    busy=true;passwordFeedback='';refresh();
+    try{await provider.changePassword(currentPassword,next);passwordFeedback='Password changed. Use it next time you sign in.';passwordError=false;}
+    catch(error){passwordFeedback=signedInErrorText(error);passwordError=true;}
+    finally{currentPassword='';next='';busy=false;refresh();}
+  }
+  async function deleteAccount(form){
+    if(!provider||busy)return;
+    const data=new FormData(form);let password=String(data.get('password')||'');
+    if(String(data.get('confirm')||'').trim()!=='DELETE'){form.querySelector('#delete-status').textContent='Type DELETE in capital letters to confirm.';return;}
+    form.querySelectorAll('input').forEach(input=>input.value='');
+    clearTimeout(timer);busy=true;feedback='';refresh();
+    try{
+      await provider.deleteAccount(password);
+      mode='login';message('Your account and cloud list were deleted.');
+    }catch(error){
+      if(error.step==='delete-account'&&user){message('Your cloud list was deleted, but the login could not be removed. Try deleting your account again.',true);await sync.open(user.uid);}
+      else message(signedInErrorText(error),true);
+    }finally{password='';busy=false;refresh();}
+  }
   function exportList(){
     const blob=new Blob([JSON.stringify(Core.cleanState(hooks.getState()),null,2)],{type:'application/json'});
     const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='store-scout-list.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
@@ -126,6 +161,9 @@
     if(action==='show-password'){const input=document.querySelector('#account-password');input.type=input.type==='password'?'text':'password';const btn=document.querySelector('[data-account-action="show-password"]');btn.textContent=input.type==='password'?'Show':'Hide';btn.setAttribute('aria-label',input.type==='password'?'Show password':'Hide password');return;}
     if(!provider||busy)return;
     if(action==='go-list'){hooks.navigate('list');return;}
+    if(action==='go-stores'){hooks.navigate('stores');return;}
+    if(action==='delete-open'){deleteOpen=true;feedback='';refresh();document.querySelector('#delete-password')?.focus();return;}
+    if(action==='delete-cancel'){deleteOpen=false;refresh();return;}
     if(action==='export'){exportList();return;}
     if(action==='review-reload'){profileDraft=null;feedback='';await sync.open(user.uid);return;}
     if(action==='reload'&&(current().dirty||profileDraft)){hooks.confirmReload(()=>act('review-reload'),exportList);return;}
@@ -138,15 +176,12 @@
       if(action==='retry-save')await sync.flush();
       if(action==='resend-email'){await provider.sendVerification();message('Verification email sent. Check your inbox and spam folder.');}
       if(action==='check-email'){await provider.refreshUser();if(!user?.emailVerified)message('Email is not verified yet. Open the link in your inbox first.');}
-      if(action==='import'){
-        const s=current();if(!s.state||s.status==='loading')return;
-        const guest=Core.cleanState(hooks.getGuest()),merged=Core.cleanState({...s.state,items:[...s.state.items,...guest.items.map(i=>({...i,id:crypto.randomUUID(),done:false}))]});
-        hooks.onState(merged);save(merged);await sync.flush();message(current().dirty?'The guest list is copied in memory but has not saved yet. Retry saving.':'Guest groceries copied to your account.');
-      }
     }catch(error){message(errorText(error),true);}finally{busy=false;refresh();}
   }
   document.addEventListener('submit',event=>{
     if(event.target.id==='account-form')void submit(event);
+    if(event.target.id==='password-form'){event.preventDefault();void changePassword(event.target);}
+    if(event.target.id==='delete-form'){event.preventDefault();void deleteAccount(event.target);}
     if(event.target.id==='profile-form'){
       event.preventDefault();const status=document.querySelector('#profile-status');
       try{const data=new FormData(event.target),profile=Core.cleanProfile(Object.fromEntries(data));const next={...hooks.getState(),profile};profileDraft=null;save(next);hooks.onState(next);profileSaved=true;clearTimeout(savedTimer);savedTimer=setTimeout(()=>{profileSaved=false;refresh();},4000);refresh();}
@@ -171,7 +206,7 @@
   document.addEventListener('change',captureProfile);
   document.addEventListener('input',event=>{
     captureProfile(event);
-    if(event.target.id!=='account-password'||mode!=='signup')return;
+    if(event.target.id!=='new-password'&&(event.target.id!=='account-password'||mode!=='signup'))return;
     Core.passwordChecks(event.target.value).forEach(check=>{
       const row=document.querySelector(`[data-requirement="${check.id}"]`);if(!row)return;
       row.classList.toggle('requirement-met',check.passed);row.classList.toggle('requirement-missing',!check.passed);

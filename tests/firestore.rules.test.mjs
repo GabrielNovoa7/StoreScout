@@ -60,7 +60,20 @@ test("owner updates require the next revision, server timestamp, and allowed fie
   await assertFails(setDoc(ref, valid(2)));
   await assertFails(setDoc(ref, { ...valid(3), password: "not allowed" }));
   await assertFails(setDoc(ref, { ...valid(3), updatedAt: new Date(0) }));
-  await assertFails(deleteDoc(ref));
+});
+test("only the verified owner can delete their list", async () => {
+  await env.withSecurityRulesDisabled(async (context) => {
+    await setDoc(doc(context.firestore(), "users/dave/lists/main"), valid(1));
+  });
+  for (const context of [
+    env.authenticatedContext("bob", { email_verified: true }),
+    env.authenticatedContext("dave", { email_verified: false }),
+    env.unauthenticatedContext(),
+  ]) {
+    await assertFails(deleteDoc(doc(context.firestore(), "users/dave/lists/main")));
+  }
+  const owner = env.authenticatedContext("dave", { email_verified: true }).firestore();
+  await assertSucceeds(deleteDoc(doc(owner, "users/dave/lists/main")));
 });
 test("new lists cannot skip revisions or write at unapproved paths", async () => {
   const db = env

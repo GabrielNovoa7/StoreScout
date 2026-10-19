@@ -1142,3 +1142,78 @@ h3 {
   padding: 6px 14px;
   font-size: 13px;
 }
+
+/* Account: password change, delete account, What's new */
+.password-change-form,
+.delete-account-form {
+  margin-top: 28px;
+}
+.delete-account-form label {
+  display: block;
+  margin-top: 12px;
+}
+.account-data .button {
+  margin-top: 6px;
+}
+.button.danger {
+  background: transparent;
+  color: #b2453b;
+  border: 1px solid currentColor;
+}
+.delete-account-form .button.danger {
+  background: #b2453b;
+  color: #fff;
+  border-color: #b2453b;
+}
+.update-note {
+  margin: 16px 0;
+}
+.update-note small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.update-note h3 {
+  margin: 2px 0 6px;
+  font-size: 16px;
+}
+.update-note ul {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.7;
+}
+
+/* My List: Stores you're shopping at (icons share the card width) */
+.next-card .store-pair {
+  display: grid;
+  gap: 10px;
+  align-items: center;
+}
+.next-card .store-pair .store-mark {
+  width: 100%;
+  max-width: 88px;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 14px;
+  font-size: 22px;
+}
+/* Kroger's icon is a full blue square: let it fill the tile with no white border */
+.store-mark.kroger.has-logo {
+  background: #1768b2 !important;
+}
+.store-mark.kroger.has-logo img {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Account: Choose your closest stores */
+.closest-stores {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.closest-stores > span {
+  font-size: 13px;
+  font-weight: 550;
+}

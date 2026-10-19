@@ -5,6 +5,7 @@
   const Account = window.ScoutAccount;
   const Retailers = window.ScoutRetailers;
   const KEY = "store-scout-gui-v1";
+  const UPDATES_KEY = "store-scout-updates-seen";
   let storageOK = true,
     state;
   try {
@@ -115,6 +116,10 @@
     const active = !!s && isOn(s.id) && s.live && (Retailers?.available?.(s.id) ?? true);
     return `<span class="store-status ${active ? "is-active" : ""}"><span class="status-dot" aria-hidden="true"></span>${active ? "Active" : "Not active"}</span>`;
   };
+  // Where each live store's prices come from, shown on the Stores cards.
+  const priceSource = (s) =>
+    ({ kroger: "Official Kroger API", walmart: "Official Walmart API", wholefoods: "From wholefoodsmarket.com" })[s.id] ||
+    "Live store prices";
   const storeBadge = (id) => {
     const store = storeFor(id);
     const logo = logoUrl(store);
@@ -269,7 +274,7 @@
     <form class="quick-add" id="quick-add">${icon("plus")}<input name="grocery" aria-label="Add a grocery item" placeholder="Add an item, like oat milk" maxlength="100" required><button type="submit" aria-label="Add item">${icon("arrow")}</button></form>
     <div class="list-bottom">${icon("clock")} Your product picks are remembered for next time.<button data-action="navigate" data-view="shopping">Go shopping ${icon("arrow")}</button></div></section>
     <aside class="right-rail"><section class="sync-card"><div class="reminders-icon"><span></span><span></span><span></span></div><h2>Keep using Reminders</h2><p>Add groceries with Siri as usual. Store Scout shows you what came in, and nothing joins your list until you approve it.</p><button class="button primary full" data-action="sync">${icon("sync")} Sync Apple Reminders</button></section>
-    <section class="next-card"><h3>Stores you compare</h3><p>${enabledStores().length} store${enabledStores().length === 1 ? "" : "s"} near ${esc(shopZip())}.</p><div class="store-pair">${enabledStores().map(storeBadge).join("")}<span>${esc(enabledStores().map((id) => locationFor(id)?.name || storeFor(id)?.name).join(" & ") || "No stores enabled")}</span></div><button data-action="navigate" data-view="stores">Change stores ${icon("arrow")}</button></section></aside></div>${demo()}`
+    <section class="next-card"><h3>Stores you’re shopping at</h3>${enabledStores().length ? `<div class="store-pair" style="grid-template-columns:repeat(${enabledStores().length},minmax(0,1fr))">${enabledStores().map(storeBadge).join("")}</div>` : "<p>No stores chosen yet.</p>"}<button data-action="navigate" data-view="stores">Change stores ${icon("arrow")}</button></section></aside></div>${demo()}`
     );
   }
   function row(item) {
@@ -474,7 +479,7 @@
       : live
         ? `<strong>No store chosen</strong><small>Using the nearest store to ${esc(shopZip())}</small>`
         : "<strong>Location search coming soon</strong><small>Available once live prices are connected</small>";
-    return `<article class="store-card"><div class="store-visual ${esc(s.id)}">${storeBadge(s.id)}</div><div class="store-card-body"><div class="store-name-line"><h2>${esc(s.name)}</h2>${storeStatus(s)}<button class="toggle ${on ? "enabled" : ""}" role="switch" aria-checked="${on}" aria-label="Include ${esc(s.name)} in comparisons" data-action="toggle-store" data-store="${esc(s.id)}"><span></span></button></div><div class="store-location">${icon("pin")}<span>${where}${loc ? `<button class="text-button use-nearest" data-action="clear-location" data-store="${esc(s.id)}">Use nearest</button>` : ""}</span></div><div class="store-facts"><span>${icon("spark")} ${s.pricing === "weekly-ad" ? "Weekly ad prices" : live ? "Live prices" : "Sample prices"}</span><span>${s.pricing === "weekly-ad" ? "Updated each week" : live ? "Official retailer API" : `${samples} sample products`}</span></div>${s.family?.length ? `<p class="store-family">Also covers ${esc(s.family.join(", "))}</p>` : ""}${live && locationResults[s.id] ? `<div class="nearby-stores"><p class="nearby-label">Nearby stores</p>${locationList(s)}</div>` : ""}<button class="button secondary full" data-action="browse-store" data-store="${esc(s.id)}">${live ? "Search products" : "Browse sample products"} ${icon("arrow")}</button></div></article>`;
+    return `<article class="store-card"><div class="store-visual ${esc(s.id)}">${storeBadge(s.id)}</div><div class="store-card-body"><div class="store-name-line"><h2>${esc(s.name)}</h2>${storeStatus(s)}<button class="toggle ${on ? "enabled" : ""}" role="switch" aria-checked="${on}" aria-label="Include ${esc(s.name)} in comparisons" data-action="toggle-store" data-store="${esc(s.id)}"><span></span></button></div><div class="store-location">${icon("pin")}<span>${where}${loc ? `<button class="text-button use-nearest" data-action="clear-location" data-store="${esc(s.id)}">Use nearest</button>` : ""}</span></div><div class="store-facts"><span>${icon("spark")} ${s.pricing === "weekly-ad" ? "Weekly ad prices" : live ? "Live prices" : "Sample prices"}</span><span>${s.pricing === "weekly-ad" ? "Updated each week" : live ? priceSource(s) : `${samples} sample products`}</span></div>${s.family?.length ? `<p class="store-family">Also covers ${esc(s.family.join(", "))}</p>` : ""}${live && locationResults[s.id] ? `<div class="nearby-stores"><p class="nearby-label">Nearby stores</p>${locationList(s)}</div>` : ""}<button class="button secondary full" data-action="browse-store" data-store="${esc(s.id)}">${live ? "Search products" : "Browse sample products"} ${icon("arrow")}</button></div></article>`;
   }
   function storesPage() {
     const searchable = liveStores();
@@ -499,6 +504,11 @@
       return;
     }
     areaZip = zip;
+    // Signed-in shoppers keep this ZIP as their shopping ZIP (it used to be set on the Account page).
+    if (Account.user() && state.profile && state.profile.zip !== zip) {
+      state.profile = { ...state.profile, zip };
+      save();
+    }
     locationStatus = `Looking for stores near ${zip}…`;
     locationResults = {};
     render();
@@ -563,6 +573,38 @@
     document
       .querySelectorAll(".cloud-save-status")
       .forEach((el) => (el.textContent = storageLabel()));
+  }
+  // What's new: show notes from updates.js that this browser hasn't seen yet.
+  function showUpdates() {
+    const notes = window.ScoutUpdates || [];
+    if (!notes.length) return;
+    let seen;
+    try {
+      seen = localStorage.getItem(UPDATES_KEY);
+      // Brand-new visitors start from the latest note instead of seeing old ones.
+      if (seen === null && localStorage.getItem(KEY) === null) {
+        localStorage.setItem(UPDATES_KEY, notes[0].id);
+        return;
+      }
+    } catch {
+      return;
+    }
+    if (seen === notes[0].id) return;
+    const index = notes.findIndex((note) => note.id === seen);
+    const fresh = notes.slice(0, index < 0 ? 3 : Math.min(index, 3));
+    const esc = (value) =>
+      String(value ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+    openDialog(
+      `<h2 id="dialog-title">What’s new in Store Scout</h2>${fresh
+        .map(
+          (note) =>
+            `<section class="update-note"><small>${esc(note.date)}</small><h3>${esc(note.title)}</h3><ul>${note.items.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>`,
+        )
+        .join("")}<div class="account-actions"><button class="button primary" data-action="close-dialog">Got it</button></div>`,
+    );
+    try {
+      localStorage.setItem(UPDATES_KEY, notes[0].id);
+    } catch {}
   }
   function openDialog(content) {
     document.querySelector("#dialog-content").innerHTML =
@@ -893,6 +935,7 @@
   });
   view = names[location.hash.slice(1)] ? location.hash.slice(1) : "list";
   render();
+  showUpdates();
   void Account.init({
     getState: () => state,
     getGuest: readGuest,

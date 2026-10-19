@@ -80,7 +80,9 @@ service cloud.firestore {
       allow create: if isOwner(uid) && validList() && request.resource.data.revision == 1;
       allow update: if isOwner(uid) && validList()
         && request.resource.data.revision == resource.data.revision + 1;
-      // No collection listing, sharing, or client deletion in this increment.
+      // Owners may delete their own list when they delete their account.
+      allow delete: if isOwner(uid);
+      // No collection listing or sharing in this increment.
     }
     match /{document=**} { allow read, write: if false; }
   }
