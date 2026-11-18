@@ -2,12 +2,12 @@
  "retailer": "sellers",
  "source": "https://sellersbros.com/weekly-ad",
  "adFiles": [
-  "https://sellersbros.com/s/SellersMailerWeb_1111.pdf",
-  "https://sellersbros.com/s/SellersInStoreWeb_1111.pdf"
+  "https://sellersbros.com/s/SellersMailer_1118_WEB.pdf",
+  "https://sellersbros.com/s/SellersInStore_1118_WEB.pdf"
  ],
- "validFrom": "2026-11-11",
- "validTo": "2026-11-17",
- "fetchedAt": "2026-11-11T21:42:57+00:00",
+ "validFrom": null,
+ "validTo": null,
+ "fetchedAt": "2026-11-18T22:27:55+00:00",
  "stores": [
   {
    "id": "sb-8011-elvera",
@@ -82,964 +82,34 @@
  ],
  "products": [
   {
-   "name": "Green Tunas",
-   "details": "Fresh",
-   "price": 0.5,
-   "deal": "6 for $2.99",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "0235487b9dc9"
-  },
-  {
-   "name": "Banana Leaves",
-   "details": "Fresh",
-   "price": 1.99,
+   "name": "Crema Salvadoreña",
+   "details": "San Juan",
+   "price": 2.89,
    "deal": null,
    "unit": "lb",
    "page": 1,
-   "source": "Mailer",
-   "productId": "25518565a7ed"
+   "source": "In-store ad",
+   "productId": "d47e16c26fcf"
   },
   {
-   "name": "Yellow Onions",
-   "details": "Fresh",
-   "price": 0.75,
-   "deal": "4 for $2.99",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "e0954da7f245"
-  },
-  {
-   "name": "Mandarins",
-   "details": "Sweet & Juicy",
-   "price": 0.75,
-   "deal": "4 for $3.00",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "88bac64c65f0"
-  },
-  {
-   "name": "Juice Carrots",
-   "details": "Fresh",
-   "price": 0.75,
-   "deal": "4 for $2.99",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "1cfe4c8dc97d"
-  },
-  {
-   "name": "Radish",
-   "details": "Fresh 1 Lb. Bag",
-   "price": 2.99,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "3e98f861252a"
-  },
-  {
-   "name": "Mustard Greens",
+   "name": "Muenster",
    "details": "",
-   "price": 1.5,
-   "deal": "2 for $3.00",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "42aa3618f5ca"
-  },
-  {
-   "name": "Head Lettuce",
-   "details": "Fresh & Crisp",
-   "price": 2.99,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "9120163db4f3"
-  },
-  {
-   "name": "Corn",
-   "details": "Sweet",
-   "price": 0.75,
-   "deal": "4 for $2.99",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "8978a934c5f9"
-  },
-  {
-   "name": "Purple Garlic",
-   "details": "Fresh Per Unit",
-   "price": 0.75,
-   "deal": "4 for $2.99",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "666ab61a4eb8"
-  },
-  {
-   "name": "Beef Soup Mix",
-   "details": "Family Pack • Extra Meaty",
-   "price": 2.97,
+   "price": 4.79,
    "deal": null,
    "unit": "lb",
    "page": 1,
-   "source": "Mailer",
-   "productId": "6a1ce80e5c82"
+   "source": "In-store ad",
+   "productId": "1280358c132e"
   },
   {
-   "name": "Regular Ground Beef",
-   "details": "Family Pack 73/27",
-   "price": 1.97,
+   "name": "Original Ham",
+   "details": "FUD",
+   "price": 4.59,
    "deal": null,
    "unit": "lb",
    "page": 1,
-   "source": "Mailer",
-   "productId": "2377353fd8e7"
-  },
-  {
-   "name": "Navel Oranges",
-   "details": "Sweet & Juicy · 4 Lb. Bag",
-   "price": 2.99,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "4387676297b8"
-  },
-  {
-   "name": "Russet",
-   "details": "Fresh 5 Lb. Bag",
-   "price": 0.75,
-   "deal": "4 for $3.00",
-   "unit": "lb",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "53338e061a8f"
-  },
-  {
-   "name": "Gain Ultra Dish Soap",
-   "details": "Original or Honey Berry Hula · 21.6 oz. • Jabón Lavaplatos",
-   "price": 3.0,
-   "deal": "2 for $6.00",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "521b28643977"
-  },
-  {
-   "name": "Crisco Vegetable or Canola Oil Doguet’s Long Grain Rice",
-   "details": "40 oz. • Aceite",
-   "price": 16.99,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "7fb6144a2e0d"
-  },
-  {
-   "name": "Frito Lay Doritos or Ruffles",
-   "details": "Select Varieties 7.25-10.75 oz. • Botanas",
-   "price": 2.49,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "b21d3c0833d3"
-  },
-  {
-   "name": "Frito Lay Sabritas",
-   "details": "Select Varieties · 6-9.25 oz.",
-   "price": 3.33,
-   "deal": "3 for $9.99",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "afec5c23ddd7"
-  },
-  {
-   "name": "Libby’s Jumbo Canned Vegetables or Ranch Style Beans",
-   "details": "Select Varieties • 28-29 oz. · Select Varieties • 26 oz.",
-   "price": 1.99,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "aed952fe454e"
-  },
-  {
-   "name": "McCormick Mayonnaise",
-   "details": "with Lime · 28 oz.",
-   "price": 3.49,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "03b27185ec2a"
-  },
-  {
-   "name": "Poblano Peppers",
-   "details": "Fresh",
-   "price": 1.99,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "84bc2cf9def9"
-  },
-  {
-   "name": "Duncan Hines Cake Mix",
-   "details": "Select Varieties · 15.2-16.5 oz.",
-   "price": 2.0,
-   "deal": "2 for $4.00",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "386684937c46"
-  },
-  {
-   "name": "Rexing Grade A Large Eggs",
-   "details": "White Only • 18 Pack • Huevo Grande",
-   "price": 1.5,
-   "deal": "2 for $3.00",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "470733c71f7e"
-  },
-  {
-   "name": "Daisy Sour Cream",
-   "details": "24 oz.",
-   "price": 4.99,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "a77d561c69a5"
-  },
-  {
-   "name": "Avocados",
-   "details": "",
-   "price": 1.67,
-   "deal": "3 for $5.00",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "64aae16bb548"
-  },
-  {
-   "name": "Best Yet Cream Cheese",
-   "details": "8 oz.",
-   "price": 2.99,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "84ba35d0d681"
-  },
-  {
-   "name": "Tomatillos",
-   "details": "Fresh",
-   "price": 1.5,
-   "deal": "2 for $3.00",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "1a50223170c3"
-  },
-  {
-   "name": "Cilantro",
-   "details": "Fresh Bunch",
-   "price": 0.66,
-   "deal": "3 for $1.99",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "82f09ac3913b"
-  },
-  {
-   "name": "Coca-Cola, Fanta, Dr Pepper, Squirt or Sunkist Soft Drinks",
-   "details": "Select Varieties • 12 Pack 12 oz. Cans · Refrescos",
-   "price": 5.99,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "6fae57255f3e"
-  },
-  {
-   "name": "La Michoacana Guacamole",
-   "details": "16 oz. Tub",
-   "price": 4.99,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "98444eb9ac6d"
-  },
-  {
-   "name": "Chicken Breast",
-   "details": "Marinated Boneless",
-   "price": 2.99,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "5c673b8c3f1a"
-  },
-  {
-   "name": "Limes",
-   "details": "",
-   "price": 0.1,
-   "deal": "20 for $1.99",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "bddac816f645"
-  },
-  {
-   "name": "Chicken Wings",
-   "details": "Family Pack",
-   "price": 1.47,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "93b1f71d30e7"
-  },
-  {
-   "name": "Chicken Wings",
-   "details": "Marinated · Marinadas",
-   "price": 2.29,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "745547a26c33"
-  },
-  {
-   "name": "Chicken Milanesa",
-   "details": "Family Pack • Boneless",
-   "price": 2.47,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "351b9ed2aab4"
-  },
-  {
-   "name": "Pork Finger Ribs",
-   "details": "Family Pack",
-   "price": 3.49,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "fd9d48f1e941"
-  },
-  {
-   "name": "Marinated Beef Taco Meat",
-   "details": "",
-   "price": 5.99,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "1712f5d259ee"
-  },
-  {
-   "name": "Top Sirloin Steaks",
-   "details": "Family Pack",
-   "price": 6.99,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "8e17d9bd079c"
-  },
-  {
-   "name": "Beef Shoulder Steaks",
-   "details": "Family Pack • Bone In",
-   "price": 4.97,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "447aa574b820"
-  },
-  {
-   "name": "Magnolia Condensed Milk or Best Yet All or Imperial Sugar Mas Tamales Masa Spreader",
-   "details": "14 oz. · 5 Lbs. · 2 Lbs.",
-   "price": 2.0,
-   "deal": "2 for $4.00",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "01b83b9abb4e"
-  },
-  {
-   "name": "Sweetened Purpose Flour",
-   "details": "14 oz. · 5 Lbs.",
-   "price": 1.5,
-   "deal": "2 for $3.00",
-   "unit": "each",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "738d4a3a3b40"
-  },
-  {
-   "name": "Modelo Especial, Modelo Negra, Dos Equis, Pacifico Clara or Victoria",
-   "details": "12 Pack 12 oz. Cans",
-   "price": 4.47,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "Mailer",
-   "productId": "a631a996b78c"
-  },
-  {
-   "name": "Sour Cream",
-   "details": "16 oz.",
-   "price": 2.0,
-   "deal": "2 for $4.00",
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "7c6094c912d5"
-  },
-  {
-   "name": "Butterbread",
-   "details": "20 oz.",
-   "price": 2.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "51de92c91fd3"
-  },
-  {
-   "name": "Novelties",
-   "details": "Select Varieties 6-9 ct.",
-   "price": 3.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "c14c019d5392"
-  },
-  {
-   "name": "Full Circle Trash Bags",
-   "details": "Select Varieties · 20-70 ct.",
-   "price": 6.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "2afc0e484fd5"
-  },
-  {
-   "name": "El Mexicano Drinkable Yogurt",
-   "details": "Select Varieties · 28 oz.",
-   "price": 2.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "9ebb629b6ad3"
-  },
-  {
-   "name": "Vicks VapoRub",
-   "details": "Select Varieties · 1.76 oz.",
-   "price": 5.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "2aceabce4b3a"
-  },
-  {
-   "name": "Calidad Chips",
-   "details": "Select Varieties · 10-11 oz.",
-   "price": 3.49,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "90436bb78b27"
-  },
-  {
-   "name": "Sauce",
-   "details": "Select Varieties • 24 oz.",
-   "price": 1.5,
-   "deal": "2 for $3.00",
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "86f5f21fb5f2"
-  },
-  {
-   "name": "Barilla Pasta Hunt's Pasta",
-   "details": "Select Varieties• 16 oz. · Select Varieties • 24 oz.",
-   "price": 7.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "a99ec5a1c6ca"
-  },
-  {
-   "name": "of Oats Cereal",
-   "details": "Select Varieties • 18 oz.",
-   "price": 4.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "84e35f845db7"
-  },
-  {
-   "name": "Busch Light",
-   "details": "30 Pack 12 oz. Cans",
-   "price": 21.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "1386bfc61a06"
-  },
-  {
-   "name": "Pepsi Soft",
-   "details": "Select Varieties",
-   "price": 2.25,
-   "deal": "2 for $4.50",
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "4a1d6915cc0b"
-  },
-  {
-   "name": "Electrolit Electrolyte Beverages",
-   "details": "Select Varieties · 6 Pack 12 oz. Btls.",
-   "price": 9.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "89a8ece91982"
-  },
-  {
-   "name": "Monster Energy Drinks",
-   "details": "Select Varieties · 12 Pack 16 oz. Cans",
-   "price": 1.5,
-   "deal": "2 for $3.00",
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "483167794e08"
-  },
-  {
-   "name": "Gatorade Sports Drinks",
-   "details": "Select Varieties · 28 oz. Btl.",
-   "price": 5.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "8b00e8f24eef"
-  },
-  {
-   "name": "Frito Lay Multipack",
-   "details": "Select Varieties · 10 ct.",
-   "price": 4.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "a904df7c2bd3"
-  },
-  {
-   "name": "Raid Ant & Roach Spray",
-   "details": "Select Varieties · 17.5 oz.",
-   "price": 2.5,
-   "deal": "2 for $5.00",
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "386cdf09a015"
-  },
-  {
-   "name": "Frito Lay Cheetos",
-   "details": "Select Varieties · 6.5-10 oz.",
-   "price": 1.19,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "35baee231355"
-  },
-  {
-   "name": "Hellmann’s Mayonnaise",
-   "details": "Regular Only • 30 oz.",
-   "price": 3.49,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "ab084289667f"
-  },
-  {
-   "name": "Taquitos",
-   "details": "Select Varieties · 16.2-22.5 oz.",
-   "price": 5.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "ae51182a3f80"
-  },
-  {
-   "name": "Busch or",
-   "details": "30 Pack 12 oz. Cans",
-   "price": 13.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "b2d89b6acd83"
-  },
-  {
-   "name": "Nabisco Oreo Cookies Triscuit, Good Thins or Wheat Thins",
-   "details": "Select Varieties 9.21-14 oz. · Select Varieties 3.5-8.5 oz.",
-   "price": 3.79,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "28821e762c43"
-  },
-  {
-   "name": "Stores",
-   "details": "",
-   "price": 19.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "778ed5a5e790"
-  },
-  {
-   "name": "Pre-Cooked Corn Meal",
-   "details": "White or Yellow · 5 Lbs.",
-   "price": 3.49,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "e2cf20b7f3ae"
-  },
-  {
-   "name": "Coffeemate Creamers",
-   "details": "Select Varieties · 32 oz.",
-   "price": 3.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "cf888e101fcb"
-  },
-  {
-   "name": "Ocean Spray Cranberry Cocktail Clamato Tomato Cocktail",
-   "details": "Select Varieties • 101 oz. · Select Varieties • 64 oz.",
-   "price": 1.39,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "8426d944d6b2"
-  },
-  {
-   "name": "Guerrero White Corn Tortillas",
-   "details": "80 ct.",
-   "price": 5.0,
-   "deal": "2 for $10.00",
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "c3fde22d8f8c"
-  },
-  {
-   "name": "El Mexicano Coconut Water",
-   "details": "16.9 oz.",
-   "price": 5.69,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "fead6afcce69"
-  },
-  {
-   "name": "Alamo Bleach",
-   "details": "Gallon",
-   "price": 3.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "f39f1087a508"
-  },
-  {
-   "name": "Coca-Cola Soft Drinks or Pepsi Soft Drinks",
-   "details": "Select Varieties 8 Pack 12 oz. Btls. · or 10 Pack 7.5 oz. Mini Cans · Select Varieties 8 Pack 12 oz. Btls",
-   "price": 10.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "9358993582a9"
-  },
-  {
-   "name": "Sazón Goya y Achiote",
-   "details": "6.33 oz.",
-   "price": 5.79,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "925397343837"
-  },
-  {
-   "name": "Corona, Modelo Especial or Dos Equis",
-   "details": "24 Pack 12 oz. Btls.",
-   "price": 18.49,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "714c7daeb369"
-  },
-  {
-   "name": "Kellogg's Rice Krispies Treats Betty Crocker Fruit Snacks",
-   "details": "Original • 8 ct. · Select Varieties • 4.5-8 oz.",
-   "price": 4.49,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "03b65a7add0d"
-  },
-  {
-   "name": "Totino’s Pizza Rolls",
-   "details": "Select Varieties · 100 ct.",
-   "price": 8.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "412463d910c4"
-  },
-  {
-   "name": "Goya Beans",
-   "details": "Pinto or Black · 46 oz.",
-   "price": 2.5,
-   "deal": "2 for $5.00",
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "b35e7f771ead"
-  },
-  {
-   "name": "Pepsi Soft Drinks Gatorade Sports Drinks",
-   "details": "Select Varieties • 24 Pack 12 oz. Cans · Select Varieties • 18 Pack 12 oz. Btls.",
-   "price": 4.19,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "8a3ed9ca8f9c"
-  },
-  {
-   "name": "Blue Bell Ice Cream",
-   "details": "Select Varieties · Pint",
-   "price": 2.49,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "96acf83c65e1"
-  },
-  {
-   "name": "Saba Feminine Pads",
-   "details": "Select Varieties · 14-18 ct.",
-   "price": 35.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "96284ecb50a7"
-  },
-  {
-   "name": "Flav-R-Pac Vegetables",
-   "details": "Ea. Select Varieties • 12 oz.",
-   "price": 1.49,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "580c7db29d88"
-  },
-  {
-   "name": "Pearl Milling Company Pancake Mix or Syrup",
-   "details": "Select Varieties • 32 oz. · Select Varieties • 24 oz.",
-   "price": 5.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "6b5cd60f1120"
-  },
-  {
-   "name": "Idahoan Mashed Potatoes Oscar Mayer Real Bacon Bits",
-   "details": "Original • 13.75 oz. · 3 oz.",
-   "price": 2.5,
-   "deal": "2 for $5.00",
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "fe20bb108639"
-  },
-  {
-   "name": "Frozen",
-   "details": "Ea. Select Varieties • 12 oz.",
-   "price": 5.49,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "736ca1b82b7b"
-  },
-  {
-   "name": "Lala Blended Yogurt",
-   "details": "16 oz. · Select Varieties • 32 oz.",
-   "price": 2.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "a2edc2c4833b"
-  },
-  {
-   "name": "Nature's Own Hamburger or Hot Dog Buns",
-   "details": "20 oz. · 8 ct.",
-   "price": 2.49,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "91a9d4b39445"
-  },
-  {
-   "name": "Tortilla",
-   "details": "Select Varieties",
-   "price": 1.69,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "95e9af0278a3"
-  },
-  {
-   "name": "Bud Light, Tecate, Tecate Light or Miller Lite",
-   "details": "12 Pack 12 oz. Cans or Btls.",
-   "price": 1.67,
-   "deal": "3 for $5.00",
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "40a9b9319ff9"
-  },
-  {
-   "name": "Folgers Instant Coffee",
-   "details": "Classic Roast · 8 oz.",
-   "price": 4.49,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "f3271971d941"
-  },
-  {
-   "name": "Gelatin Mix Royal Flan",
-   "details": "Select Varieties • 3 oz. · 3.8 oz.",
-   "price": 4.49,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "b44c823778b9"
-  },
-  {
-   "name": "Colgate Plus Toothbrush Soft or Medium Colgate Toothpaste",
-   "details": "Select Varieties · 60% Free • 4 oz.",
-   "price": 2.74,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "a59c2d06e6e0"
-  },
-  {
-   "name": "Revlon Colorsilk Hair Dye",
-   "details": "Assorted Colors • 1 ct.",
-   "price": 7.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "461a692a05c4"
-  },
-  {
-   "name": "Borden Milk",
-   "details": "Select Varieties · Gallon",
-   "price": 3.49,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "df9e44d969ef"
-  },
-  {
-   "name": "Almond Milk",
-   "details": "Select Varieties · 64 oz.",
-   "price": 3.69,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "174dbf695e04"
-  },
-  {
-   "name": "Fabuloso Multipurpose Cleaner",
-   "details": "Select Varieties • 56 oz.",
-   "price": 2.69,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "0a828a3f17c7"
-  },
-  {
-   "name": "La Michoacana Jasmine Rice",
-   "details": "5 Lbs.",
-   "price": 3.0,
-   "deal": "2 for $6.00",
-   "unit": "each",
-   "page": 2,
-   "source": "Mailer",
-   "productId": "14c99ee30229"
+   "source": "In-store ad",
+   "productId": "12276af2b272"
   },
   {
    "name": "Oaxaca",
@@ -1052,284 +122,384 @@
    "productId": "4e5e12648472"
   },
   {
-   "name": "Cooked Ham",
-   "details": "La Michoacana",
-   "price": 3.69,
+   "name": "Fresco",
+   "details": "",
+   "price": 3.29,
    "deal": null,
    "unit": "lb",
    "page": 1,
    "source": "In-store ad",
-   "productId": "d92d6f519264"
+   "productId": "d929e068753d"
   },
   {
-   "name": "Pork Chorizo Bola",
-   "details": "La Michoacana",
-   "price": 3.69,
+   "name": "Eckrich Smoked Sausage",
+   "details": "Family Pack · All Varieties Except Beef • 39 oz. Pkg. · Salchicha Ahumada",
+   "price": 2.97,
    "deal": null,
    "unit": "lb",
    "page": 1,
    "source": "In-store ad",
-   "productId": "a86c2214d6df"
+   "productId": "ca230bd28857"
+  },
+  {
+   "name": "Regular Ground Beef",
+   "details": "Family Pack 73/27 · Limit 2 Packs with $20 Purchase",
+   "price": 3.97,
+   "deal": null,
+   "unit": "lb",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "3b6b9379be41"
+  },
+  {
+   "name": "Navel Oranges",
+   "details": "4 Lb. Bag",
+   "price": 2.99,
+   "deal": null,
+   "unit": "lb",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "4387676297b8"
+  },
+  {
+   "name": "Mazola Oil",
+   "details": "Corn, Corn Plus, · Canola or Vegetable",
+   "price": 16.99,
+   "deal": null,
+   "unit": "each",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "3e9409954fe4"
+  },
+  {
+   "name": "Regular Beef Tripe",
+   "details": "Menudo · Regular",
+   "price": 2.19,
+   "deal": null,
+   "unit": "lb",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "d09418797d68"
+  },
+  {
+   "name": "Gold Medal Flour or Imperial Sugar",
+   "details": "5 Lbs. • Harina · 4 Lbs. • Azucar",
+   "price": 3.0,
+   "deal": "2 for $6.00",
+   "unit": "each",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "f3d3d0f15948"
+  },
+  {
+   "name": "Frito Lay Cheetos, Fritos or Sunchips",
+   "details": "Select Varieties • 6.5-10 oz. • Botanas",
+   "price": 1.99,
+   "deal": null,
+   "unit": "each",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "0e8461376d2c"
+  },
+  {
+   "name": "Coca-Cola Soft Drinks",
+   "details": "Select Varieties • 20 Pack 12 oz. Cans · Refrescos",
+   "price": 8.99,
+   "deal": null,
+   "unit": "each",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "85b3f634ba2e"
+  },
+  {
+   "name": "Blue Bell Ice Cream or Ice Cream Cups",
+   "details": "All Rims • Half Gallon",
+   "price": 4.99,
+   "deal": null,
+   "unit": "each",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "a8e4a43edce8"
+  },
+  {
+   "name": "Cooked Salad Shrimp",
+   "details": "Sea Best • 100-200 ct. · 8 oz. Pkg.",
+   "price": 4.19,
+   "deal": null,
+   "unit": "pkg",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "74a31da7948e"
+  },
+  {
+   "name": "Clear Bag Swai Fillets",
+   "details": "Sea Best · 32 oz. Pkg.",
+   "price": 7.69,
+   "deal": null,
+   "unit": "pkg",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "c0fbaaa8abdc"
+  },
+  {
+   "name": "Pork Lard",
+   "details": "Manteca",
+   "price": 2.99,
+   "deal": null,
+   "unit": "lb",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "8450ebe0841a"
+  },
+  {
+   "name": "Cooked Seafood Combo",
+   "details": "Sea Best · 16 oz. Pkg.",
+   "price": 4.99,
+   "deal": null,
+   "unit": "pkg",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "2d6b0b2ce698"
+  },
+  {
+   "name": "Shell-On Raw Shrimp",
+   "details": "Sea Best • 60/70 ct. · 16 oz. Pkg.",
+   "price": 6.49,
+   "deal": null,
+   "unit": "pkg",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "454b5b07575b"
   },
   {
    "name": "Sea Best Tilapia Fillets",
-   "details": "16 oz. Pkg.",
-   "price": 4.39,
+   "details": "32 oz. Pkg.",
+   "price": 8.79,
    "deal": null,
+   "unit": "pkg",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "6a18c6fe4126"
+  },
+  {
+   "name": "Pork for Carnitas",
+   "details": "Family Pack · Boneless",
+   "price": 2.49,
+   "deal": null,
+   "unit": "lb",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "85c4d24ca31e"
+  },
+  {
+   "name": "Sea Best Atlantic Salmon Fillets",
+   "details": "16 oz. Pkg.",
+   "price": 11.99,
+   "deal": null,
+   "unit": "pkg",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "1daf00feb8dd"
+  },
+  {
+   "name": "Modelo Cheladas Pacifico, Corona Extra or Modelo Especial",
+   "details": "12 Pack 12 oz. Cans · 12 Pack 12 oz. Btls.",
+   "price": 1.77,
+   "deal": null,
+   "unit": "lb",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "49f92ad73012"
+  },
+  {
+   "name": "Limes",
+   "details": "",
+   "price": 0.1,
+   "deal": "20 for $1.99",
    "unit": "each",
    "page": 1,
    "source": "In-store ad",
-   "productId": "3ee1c3a88598"
+   "productId": "bddac816f645"
   },
   {
-   "name": "Top Sirloin Steaks",
-   "details": "Family Pack",
+   "name": "Bone In Pork Stew Meat",
+   "details": "Family Pack · Limit 2 Packs with $20 Purchase",
+   "price": 1.47,
+   "deal": null,
+   "unit": "lb",
+   "page": 1,
+   "source": "In-store ad",
+   "productId": "141d7c8219a2"
+  },
+  {
+   "name": "Fresh Turkey Wings",
+   "details": "",
    "price": 2.99,
    "deal": null,
    "unit": "lb",
    "page": 1,
    "source": "In-store ad",
-   "productId": "57801760e9fc"
+   "productId": "e33e45ee78e5"
   },
   {
-   "name": "Peeled Cooked Shrimp",
-   "details": "Sea Best • 70/90 ct. · 16 oz. Pkg.",
-   "price": 7.59,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "In-store ad",
-   "productId": "46455f889a0f"
-  },
-  {
-   "name": "Pork Neckbones",
-   "details": "Family Pack",
-   "price": 5.99,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "In-store ad",
-   "productId": "222e3ce1b1f9"
-  },
-  {
-   "name": "Sea Best Flounder Fillets",
-   "details": "16 oz. Pkg.",
-   "price": 6.29,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "In-store ad",
-   "productId": "bc445dedd97b"
-  },
-  {
-   "name": "Sea Best Cooked Octopus Pieces",
-   "details": "16 oz. Pkg.",
-   "price": 7.49,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "In-store ad",
-   "productId": "94f248890384"
-  },
-  {
-   "name": "Modelo Especial, Modelo Negra, Dos Equis, Pacifico Clara or Victoria",
-   "details": "12 Pack 12 oz. Cans",
-   "price": 2.47,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "In-store ad",
-   "productId": "a75fbb4db48e"
-  },
-  {
-   "name": "Chicken Breast",
-   "details": "Marinated Boneless",
-   "price": 17.99,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "In-store ad",
-   "productId": "408cae0c1bb2"
-  },
-  {
-   "name": "Easy Off Oven Cleaner",
-   "details": "14.5 oz.",
-   "price": 1.79,
-   "deal": null,
-   "unit": "each",
-   "page": 1,
-   "source": "In-store ad",
-   "productId": "c8f015afed08"
-  },
-  {
-   "name": "Pork Sirloin Chops",
-   "details": "Family Pack • Boneless",
-   "price": 4.47,
-   "deal": null,
-   "unit": "lb",
-   "page": 1,
-   "source": "In-store ad",
-   "productId": "9e9bc1a00871"
-  },
-  {
-   "name": "Fresco",
-   "details": "10 oz. Pkg.",
-   "price": 3.69,
+   "name": "La Vaquita Fresco Mexicano",
+   "details": "Kilo Pkg.",
+   "price": 4.99,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "10c83fd0c179"
+   "productId": "8ea13527e62e"
   },
   {
-   "name": "Bar-S Turkey Bologna",
-   "details": "16 oz. Pkg.",
-   "price": 3.19,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "In-store ad",
-   "productId": "829a75387820"
-  },
-  {
-   "name": "La Michoacana Red Hot Links",
-   "details": "28 oz.",
-   "price": 6.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "In-store ad",
-   "productId": "f63c2391fc2c"
-  },
-  {
-   "name": "Las Delicias Crema La Deliciosa",
-   "details": "16 oz. Pkg.",
-   "price": 2.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "In-store ad",
-   "productId": "264d6ecb7c6f"
-  },
-  {
-   "name": "El Mexicano Fresco Casero",
-   "details": "1 Kilo Pkg.",
-   "price": 9.99,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "In-store ad",
-   "productId": "14955024a419"
-  },
-  {
-   "name": "Cacique Cotija",
+   "name": "El Mexicano Oaxaca",
    "details": "10 oz. Pkg.",
    "price": 3.99,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "bc2f6293f5e3"
+   "productId": "33667bf100c1"
   },
   {
-   "name": "Cacique Oaxaca",
+   "name": "Blue Ribbon Smoked Sausage Links",
+   "details": "Original or Hot · 14 oz. Pkg.",
+   "price": 1.89,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "7d8fc3769796"
+  },
+  {
+   "name": "La Vaquita Oaxaca",
+   "details": "10 oz. Pkg.",
+   "price": 4.69,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "c049e419b116"
+  },
+  {
+   "name": "La Vaquita Crema Mexicana",
+   "details": "15 oz. Btl.",
+   "price": 3.99,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "bca5e72e7fc6"
+  },
+  {
+   "name": "Blue Ribbon Smoked Sausage Links",
+   "details": "Original or Hot · 32 oz. Pkg.",
+   "price": 3.59,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "a27aec654eb9"
+  },
+  {
+   "name": "Mexicano Panela",
    "details": "10 oz. Pkg.",
    "price": 3.99,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "3a7a1c35a9bd"
+   "productId": "dabfd3ecc49c"
   },
   {
-   "name": "El Mexicano Crema Mexicana or Oaxaqueña",
-   "details": "16 oz. Tub",
-   "price": 3.19,
+   "name": "Norteñita Mexican Blend",
+   "details": "8.1 oz. Btl.",
+   "price": 3.39,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "2a6be066bbe4"
+   "productId": "667e1f2a679c"
   },
   {
-   "name": "Mexicano Cotija en Polvo",
+   "name": "El Mexicano Casero or Cremoso",
    "details": "10 oz. Pkg.",
-   "price": 4.89,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "In-store ad",
-   "productId": "58dfcf05b0d5"
-  },
-  {
-   "name": "Bar-S Family Pack Turkey Franks",
-   "details": "48 oz. Pkg",
-   "price": 7.49,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "In-store ad",
-   "productId": "89795c545ea6"
-  },
-  {
-   "name": "Oscar Mayer Ham & Turkey Sub Kits",
-   "details": "Regular or Honey · 16 oz. Pkg.",
-   "price": 2.89,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "In-store ad",
-   "productId": "3da2b903c2ee"
-  },
-  {
-   "name": "Oscar Mayer Salami, Red Rind or Turkey Bologna",
-   "details": "16 oz. Pkg.",
    "price": 3.29,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "49c0d836ccb3"
+   "productId": "d0bc8a0b0685"
   },
   {
-   "name": "Family Pack Franks",
-   "details": "Chicken or Chicken · & Pork",
-   "price": 3.89,
+   "name": "La Vaquita Fresco Mexicano",
+   "details": "8 oz. Pkg.",
+   "price": 1.99,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "64a55ae86fd5"
+   "productId": "a0ce43db5006"
   },
   {
-   "name": "El Mexicano Casero or Cremoso",
-   "details": "14 oz. Tray",
-   "price": 5.99,
+   "name": "Mama Julia Fresco",
+   "details": "8 oz. Pkg.",
+   "price": 3.19,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "0dc4b776ae51"
+   "productId": "58d4facf6c40"
   },
   {
-   "name": "Johnsonville Italian Sausage",
-   "details": "Hot or Mild · 19 oz. Tray",
+   "name": "Mama Julia Quesadilla",
+   "details": "8 oz. Pkg.",
    "price": 2.19,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "a3c06ddeb38a"
+   "productId": "17858425f989"
   },
   {
-   "name": "El Monterey Flour Taquitos",
-   "details": "Chicken or Steak · 20 oz. Pkg.",
-   "price": 8.29,
+   "name": "Tex's Salt Pork Chunk",
+   "details": "12 oz. Pkg.",
+   "price": 4.19,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "f9394cd3e517"
+  },
+  {
+   "name": "American Choice Cooked Ham",
+   "details": "24 oz. Pkg.",
+   "price": 7.99,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "e6eb98f4254c"
+  },
+  {
+   "name": "Jimmy Dean Pork Roll Sausage",
+   "details": "Regular or Hot • 16 oz. Pkg.",
+   "price": 4.99,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "745598c97d5e"
+  },
+  {
+   "name": "Bar-S All Meat, Chicken, Bun Length or Red Franks",
+   "details": "12 oz. Pkg",
+   "price": 1.39,
    "deal": null,
    "unit": "pkg",
    "page": 2,
    "source": "In-store ad",
-   "productId": "d645d6103d88"
+   "productId": "a6f3f50b2ba2"
   },
   {
    "name": "Bar S Classic Corn Dogs",
@@ -1342,138 +512,218 @@
    "productId": "cb031168b5dd"
   },
   {
-   "name": "Cacique Ranchero Fresco",
-   "details": "Kilo Pkg.",
-   "price": 10.69,
+   "name": "Kountry Boys Sliced Bacon",
+   "details": "12 oz. Pkg.",
+   "price": 19.99,
+   "deal": null,
+   "unit": "lb",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "d9986349edb3"
+  },
+  {
+   "name": "Holmes Pecan Smoked Sausage",
+   "details": "All Varieties • 12 oz. Pkg.",
+   "price": 3.99,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "6aad3467c6cd"
+   "productId": "e6d011c865e8"
   },
   {
-   "name": "Eckrich Li’l Smokies Cocktail Links",
-   "details": "Regular or Cheese · 12-14 oz. Pkg.",
-   "price": 1.49,
+   "name": "Holmes Smoked Sausage Links",
+   "details": "All Varieties • 12 oz. Pkg.",
+   "price": 3.99,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "fc030a8d1a51"
+   "productId": "a5b779f259df"
   },
   {
-   "name": "Bar-S Family Pack Franks",
-   "details": "Meat or Chicken · 48 oz. Pkg.",
-   "price": 5.79,
+   "name": "El Mexicano Pork or Beef Chorizo",
+   "details": "9 oz. Pkg.",
+   "price": 1.39,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "f4cbdae19af9"
+   "productId": "389e6a33a80a"
   },
   {
-   "name": "Mama Julia Fresco",
-   "details": "16 oz. Pkg.",
+   "name": "Oscar Mayer Fun Pack Lunchables",
+   "details": "All Varieties • 8.9-12.2 oz. Pkg.",
+   "price": 2.69,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "6770ebcd63be"
+  },
+  {
+   "name": "Mama Julia Chorizo Loop",
+   "details": "12 oz. Pkg.",
+   "price": 3.59,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "6f0443c1c8f1"
+  },
+  {
+   "name": "Smithfield Honey Cured Ham",
+   "details": "1.5 lb. Pkg.",
+   "price": 9.99,
+   "deal": null,
+   "unit": "lb",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "74c7c3f3c7dc"
+  },
+  {
+   "name": "Tex's Smoked Links",
+   "details": "Mild or Hot • 3 Lb. Pkg.",
+   "price": 9.99,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "ee300ba6dfd7"
+  },
+  {
+   "name": "Original Chorizo",
+   "details": "8 oz. Pkg.",
+   "price": 1.89,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "e09cdf04b9e1"
+  },
+  {
+   "name": "Blue Ribbon Stack Pack Bacon",
+   "details": "24 oz. Pkg.",
+   "price": 9.29,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "4734d0222649"
+  },
+  {
+   "name": "Oscar Mayer Turkey Breast",
+   "details": "Select Varieties · 9 oz. Pkg.",
+   "price": 4.49,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "30ded64ea605"
+  },
+  {
+   "name": "Blue Ribbon Hickory Smoked Bacon",
+   "details": "12 oz. Pkg.",
+   "price": 4.49,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "539afe83cd2a"
+  },
+  {
+   "name": "Kountry Boys Sausage",
+   "details": "24 oz. Pkg.",
+   "price": 8.59,
+   "deal": null,
+   "unit": "each",
+   "page": 2,
+   "source": "In-store ad",
+   "productId": "e016b6aae133"
+  },
+  {
+   "name": "Chimex Grilling Sausage",
+   "details": "14 oz. Pkg.",
    "price": 4.29,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "474709e231f6"
+   "productId": "6be04548339f"
   },
   {
-   "name": "Mama Julia Quesadilla",
-   "details": "8 oz. Pkg.",
-   "price": 2.29,
+   "name": "Singletree Farms Smoked Links",
+   "details": "Mild or Hot · 48 oz. Pkg.",
+   "price": 5.29,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "c5aa2a12f6c0"
+   "productId": "c42d9790f92a"
   },
   {
-   "name": "Oscar Mayer Fun Pack Lunchables",
-   "details": "All Varieties · 8-12.2 oz. Pkg.",
-   "price": 2.19,
+   "name": "Lee Brand Bacon Ends and Pieces",
+   "details": "32 oz. Pkg.",
+   "price": 5.69,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "b874bbd2c6e0"
-  },
-  {
-   "name": "La Michoacana Crema Salvadoreña or Mexicana",
-   "details": "16 oz. Cup",
-   "price": 3.69,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "In-store ad",
-   "productId": "f9209c298c41"
-  },
-  {
-   "name": "El Monterey Burritos or Chimichangas",
-   "details": "All Varieties · 32 oz. Pkg.",
-   "price": 6.79,
-   "deal": null,
-   "unit": "each",
-   "page": 2,
-   "source": "In-store ad",
-   "productId": "9c0a6c194836"
+   "productId": "6fb2d1120616"
   },
   {
    "name": "Bar-S Bologna",
-   "details": "Classic, Chicken, · Thick or Garlic",
-   "price": 2.19,
+   "details": "All Meat, · Chicken,",
+   "price": 1.99,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "cbb582be602f"
+   "productId": "cfa4816596a9"
   },
   {
-   "name": "Sugardale Hot Dogs",
-   "details": "12 oz. Pkg.",
-   "price": 3.49,
+   "name": "Bar-S Sliced Bacon",
+   "details": "All Varieties · 12 oz. Pkg.",
+   "price": 3.89,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "743f64ac03c5"
+   "productId": "cdac3a9bf967"
   },
   {
-   "name": "Eddy Family Pack Smoked Sausage",
-   "details": "All Varieties · 36 oz. Pkg.",
-   "price": 10.99,
+   "name": "John Morrell Rath Smoked Bacon",
+   "details": "Hickory or Smoky Maple · 12 oz. Pkg.",
+   "price": 3.89,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "358b4fe30b9f"
+   "productId": "e25f7ebc6dfc"
   },
   {
-   "name": "Eckrich Smoked Sausage",
-   "details": "Family Pack · All Varieties",
-   "price": 8.99,
+   "name": "Holmes Sliced Smoked Sausage",
+   "details": "Original or Jalapeño · 12 oz. Pkg.",
+   "price": 3.99,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "94b6cd28d808"
+   "productId": "a5b3ccb6c155"
   },
   {
-   "name": "Cacique Original or Ranchero Chorizo",
-   "details": "Pork or Beef • 9 oz. Pkg.",
-   "price": 1.69,
+   "name": "Kountry Boys Smoked Pork Sausage",
+   "details": "All Varieties · 12 oz. Pkg.",
+   "price": 3.99,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "43a42f91bce1"
+   "productId": "e38f199a9f61"
   },
   {
    "name": "Smithfield Premium Bacon",
-   "details": "Regular, Applewood or Hickory Smoked · 12 oz. Pkg.",
+   "details": "Regular or · Applewood Thick",
    "price": 4.99,
    "deal": null,
    "unit": "each",
@@ -1482,774 +732,534 @@
    "productId": "aae95837a218"
   },
   {
-   "name": "Eckrich Family Pack Li’l Smokies Cocktail Links",
-   "details": "28 oz. Pkg.",
-   "price": 3.69,
+   "name": "Owens Pork Roll Sausage",
+   "details": "Regular or Hot • 16 oz. Pkg.",
+   "price": 9.99,
    "deal": null,
    "unit": "each",
    "page": 2,
    "source": "In-store ad",
-   "productId": "032b73bfe6dc"
+   "productId": "77059035eaf5"
   },
   {
-   "name": "Marinela",
-   "details": "Gansito, Pingüinos,",
-   "price": 3.79,
+   "name": "Ore-Ida Fries or Tater Tots",
+   "details": "Select Varieties · 22-32 oz.",
+   "price": 6.49,
    "deal": null,
    "unit": "each",
    "page": 3,
    "source": "In-store ad",
-   "productId": "bde69af724d2"
+   "productId": "d7fd9e04ee87"
   },
   {
-   "name": "Butterbread",
-   "details": "20 oz.",
+   "name": "Sparkling Ice Flavored Water",
+   "details": "Assorted Flavors · 17 oz.",
    "price": 2.0,
    "deal": "2 for $4.00",
    "unit": "each",
    "page": 3,
    "source": "In-store ad",
-   "productId": "44b080997ffb"
+   "productId": "5f31defa1050"
   },
   {
-   "name": "Pompeian Olive Oil",
-   "details": "Select Varieties · 16 oz.",
-   "price": 2.79,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "365ecf90639e"
-  },
-  {
-   "name": "Hunt’s Canned Ro•Tel Diced",
-   "details": "Select Varieties • 14.5 oz. · Select Varieties • 10 oz.",
-   "price": 4.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "8808072d28f8"
-  },
-  {
-   "name": "Tomato Cocktail",
-   "details": "Select Varieties • 64 oz.",
-   "price": 4.49,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "6e576f36beec"
-  },
-  {
-   "name": "Red Baron Classic Pizza",
-   "details": "Select Varieties · 20.6-23.5 oz.",
-   "price": 3.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "27be3c2d8342"
-  },
-  {
-   "name": "Mounsier",
-   "details": "Mango or Guava",
-   "price": 4.19,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "0aee313de3b3"
-  },
-  {
-   "name": "Idahoan Mashed Oscar Mayer",
-   "details": "Original • 13.75 oz. · 3 oz.",
-   "price": 2.5,
-   "deal": "2 for $5.00",
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "844613330113"
-  },
-  {
-   "name": "Crystal Farms Shredded, Chunk or Cream Cheese",
-   "details": "Select Varieties · 8 oz.",
-   "price": 2.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "2a2a0435eda5"
-  },
-  {
-   "name": "Ocean Spray Cranberry Cocktail Clamato",
-   "details": "Select Varieties • 101 oz. · Select Varieties • 64 oz.",
-   "price": 3.49,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "99c4670b0c8d"
-  },
-  {
-   "name": "Electrolit Electrolyte Beverages",
-   "details": "Select Varieties · 6 Pack 12 oz. Btls.",
-   "price": 1.19,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "ec950332a941"
-  },
-  {
-   "name": "Frozen",
-   "details": "Select Varieties",
-   "price": 2.49,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "253310f4cac8"
-  },
-  {
-   "name": "Almond",
-   "details": "Select Varieties",
-   "price": 6.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "fbdd2a6d77b5"
-  },
-  {
-   "name": "José Olé",
-   "details": "Select Varieties",
-   "price": 4.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "bad25101dd45"
-  },
-  {
-   "name": "Frito Lay Cheetos",
-   "details": "Select Varieties · 6.5-10 oz.",
-   "price": 5.0,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "0f1842cbe73d"
-  },
-  {
-   "name": "Goya Beans",
-   "details": "Pinto or Black · 46 oz.",
-   "price": 3.49,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "384ab7b89dff"
-  },
-  {
-   "name": "Hellmann’s Mayonnaise",
-   "details": "Regular Only • 30 oz.",
-   "price": 7.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "c82608d4e670"
-  },
-  {
-   "name": "Guerrero Tostada Casera",
-   "details": "Yellow · 12.8 oz.",
-   "price": 5.0,
-   "deal": "2 for $10.00",
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "bff42346f2ac"
-  },
-  {
-   "name": "Best Yet Cream Soup Sweet Sue Broth",
-   "details": "Chicken, Celery or Mushroom · 10.5 oz. · Chicken or Beef • 14.5 oz.",
-   "price": 3.0,
-   "deal": "2 for $6.00",
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "2a64125fc860"
-  },
-  {
-   "name": "Totino’s Pizza Rolls",
-   "details": "Select Varieties · 100 ct.",
-   "price": 2.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "c53a751a4c65"
-  },
-  {
-   "name": "McCormick Mayonnaise",
-   "details": "with Lime · 28 oz.",
-   "price": 2.49,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "d71f1c0dde86"
-  },
-  {
-   "name": "Barrilitos Soda",
+   "name": "Jarritos Soft Drinks or Mineragua",
    "details": "Select Varieties · 1.5 Ltr. Btl.",
-   "price": 4.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "012795a65670"
-  },
-  {
-   "name": "Blue Bell Ice Cream",
-   "details": "Select Varieties · Pint",
-   "price": 2.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "6ca44a5d1244"
-  },
-  {
-   "name": "Oreo Ice Cream Klondike Bars",
-   "details": "Select Varieties • 4-6 ct. · Select Varieties • 6 ct.",
    "price": 2.0,
    "deal": "2 for $4.00",
    "unit": "each",
    "page": 3,
    "source": "In-store ad",
-   "productId": "c9e3addb43a6"
+   "productId": "f562ddeef4e7"
   },
   {
-   "name": "Armour Lard",
-   "details": "8 Lbs.",
-   "price": 16.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "a337e567c530"
-  },
-  {
-   "name": "Capri Sun Drinks",
-   "details": "Select Varieties · 30 Pack",
-   "price": 1.39,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "a04f238aee14"
-  },
-  {
-   "name": "Budget Saver Twin Pops Frollies Novelties",
-   "details": "Select Varieties 12-18 ct. · Select Varieties• 6-9 ct.",
-   "price": 3.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "96f203f169b2"
-  },
-  {
-   "name": "Nabisco Oreo Cookies Triscuit, Good Thins or Wheat Thins",
-   "details": "Select Varieties 9.21-14 oz. · Select Varieties 3.5-8.5 oz.",
-   "price": 1.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "968590ecd02c"
-  },
-  {
-   "name": "El Mexicano White Hominy",
-   "details": "106 oz.",
-   "price": 2.49,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "2de4552717ac"
-  },
-  {
-   "name": "Barilla Pasta or Hunt's Pasta",
-   "details": "Select Varieties• 16 oz. · Select Varieties • 24 oz.",
-   "price": 2.0,
-   "deal": "2 for $4.00",
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "b0ff26571deb"
-  },
-  {
-   "name": "Lou Ana Peanut Oil",
-   "details": "Select Varieties • 5-6 oz. · 128 oz.",
-   "price": 16.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "77f0e295fe06"
-  },
-  {
-   "name": "Sazón Goya y Achiote",
-   "details": "6.33 oz.",
-   "price": 4.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "02810e799d82"
-  },
-  {
-   "name": "El Mexicano Coconut Water",
-   "details": "16.9 oz.",
-   "price": 3.49,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "66be7e96d611"
-  },
-  {
-   "name": "Peaches",
-   "details": "Sliced or Halves · 29 oz.",
-   "price": 2.0,
-   "deal": "2 for $4.00",
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "dc1b30c92aad"
-  },
-  {
-   "name": "Crystal Geyser Spring Water",
-   "details": "Gallon",
-   "price": 1.0,
-   "deal": "3 for $3.00",
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "cf11af04cefa"
-  },
-  {
-   "name": "Borden Premium Egg Nog",
-   "details": "Quart",
-   "price": 7.49,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "7930a1eae486"
-  },
-  {
-   "name": "Borden Milk",
-   "details": "Select Varieties · Gallon",
-   "price": 1.67,
-   "deal": "3 for $5.00",
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "544cdfe671a4"
-  },
-  {
-   "name": "Mamá Lycha Refried Red Beans",
-   "details": "28 oz.",
-   "price": 5.79,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "92c806a5740f"
-  },
-  {
-   "name": "Tomatoes Tomatoes",
-   "details": "Select Varieties • 14.5 oz. · Select Varieties • 10 oz.",
+   "name": "Kraft Salad Dressing",
+   "details": "Select Varieties · 16 oz.",
    "price": 1.5,
    "deal": "2 for $3.00",
    "unit": "each",
    "page": 3,
    "source": "In-store ad",
-   "productId": "752bc870e7a3"
+   "productId": "f35cde9e06e7"
   },
   {
-   "name": "Frito Lay Multipack",
-   "details": "Select Varieties · 10 ct.",
-   "price": 7.99,
+   "name": "La Lechera Condensed Milk",
+   "details": "Original or Fat Free · 14 oz.",
+   "price": 1.69,
    "deal": null,
    "unit": "each",
    "page": 3,
    "source": "In-store ad",
-   "productId": "29889f9dd5e3"
+   "productId": "380358d3bc8d"
   },
   {
-   "name": "Snacks",
-   "details": "Gansito, Pingüinos, · Choco Roles or · Napolitanos",
-   "price": 3.49,
+   "name": "Chocomelher",
+   "details": "14 oz.",
+   "price": 1.99,
    "deal": null,
    "unit": "each",
    "page": 3,
    "source": "In-store ad",
-   "productId": "f703e1976246"
+   "productId": "bc7eaea7e2dc"
   },
   {
-   "name": "Country Crock Spread",
-   "details": "Select Varieties · 45 oz.",
+   "name": "Rio Grande or Casino",
+   "details": "10-11 oz.",
+   "price": 1.77,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "fcdaee18ef5e"
+  },
+  {
+   "name": "Yogurts",
+   "details": "Select Varieties • 4 Pack",
+   "price": 2.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "feb785323200"
+  },
+  {
+   "name": "Klass Listo Drink Mixes",
+   "details": "Select Varieties · 14.1 oz.",
    "price": 2.29,
    "deal": null,
    "unit": "each",
    "page": 3,
    "source": "In-store ad",
-   "productId": "2f2852000644"
+   "productId": "45db9d0ac964"
   },
   {
-   "name": "Minute Maid Lemonade",
-   "details": "Select Varieties · 59 oz.",
-   "price": 0.6,
-   "deal": "5 for $3.00",
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "fda75e99437f"
-  },
-  {
-   "name": "Dairy Pure Heavy Whipping Cream",
-   "details": "Pint",
-   "price": 1.39,
+   "name": "Frito Lay or Lay's Dairy Dips",
+   "details": "Select Varieties · 15-15.75 oz.",
+   "price": 4.99,
    "deal": null,
    "unit": "each",
    "page": 3,
    "source": "In-store ad",
-   "productId": "fa79e4a532ce"
+   "productId": "8dab8e893efd"
   },
   {
-   "name": "Burritos",
-   "details": "Select Varieties · 5 oz.",
-   "price": 1.5,
-   "deal": "2 for $3.00",
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "9ece01fbc667"
-  },
-  {
-   "name": "Tropicana Orange Juice",
-   "details": "Select Varieties • 89 oz.",
-   "price": 5.69,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "796959763869"
-  },
-  {
-   "name": "Best Yet Peanut Butter Jif Peanut Butter Smucker's Squeeze Jelly",
-   "details": "16.3 oz. · Select Varieties • 16 oz. · Strawberry • 20 oz.",
-   "price": 9.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "d7809b653204"
-  },
-  {
-   "name": "José Olé",
-   "details": "Select Varieties",
-   "price": 8.99,
-   "deal": null,
-   "unit": "each",
-   "page": 3,
-   "source": "In-store ad",
-   "productId": "1a12609424fc"
-  },
-  {
-   "name": "La Michoacana Jasmine Rice",
-   "details": "5 Lbs.",
+   "name": "Pearl Milling Company Pancake Mix or Syrup",
+   "details": "Select Varieties • 10-12 oz. · Select Varieties • 32 oz. · Select Varieties • 24 oz.",
    "price": 2.5,
    "deal": "2 for $5.00",
    "unit": "each",
    "page": 3,
    "source": "In-store ad",
-   "productId": "407b1a4ea509"
+   "productId": "d2b9983ffd46"
   },
   {
-   "name": "Gold Peak Tea",
-   "details": "Select Varieties · 59 oz.",
-   "price": 1.5,
-   "deal": "2 for $3.00",
+   "name": "Ocean Spray Cranberry Sauce",
+   "details": "Whole or Jellied · 14 oz.",
+   "price": 3.0,
+   "deal": "2 for $6.00",
    "unit": "each",
-   "page": 4,
+   "page": 3,
    "source": "In-store ad",
-   "productId": "941be2be853f"
+   "productId": "3ef116c89eb8"
   },
   {
-   "name": "Energy Drinks",
-   "details": "Select Varieties • 12 oz. Can",
-   "price": 1.67,
-   "deal": "3 for $5.00",
+   "name": "Ocean Spray Cranberry Cocktails",
+   "details": "Select Varieties • 64 oz.",
+   "price": 3.0,
+   "deal": "2 for $6.00",
    "unit": "each",
-   "page": 4,
+   "page": 3,
    "source": "In-store ad",
-   "productId": "0f4b789dc116"
+   "productId": "e9fabf201098"
   },
   {
-   "name": "Friskies Cat Food",
-   "details": "Select Varieties · 5.5 oz.",
-   "price": 6.99,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "ce3fc9d094db"
-  },
-  {
-   "name": "Starbucks Frappuccino Coffee",
-   "details": "Select Varieties · 4 Pack 9.5 oz. Btls.",
-   "price": 19.99,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "167e1c9d858d"
-  },
-  {
-   "name": "Advil Pain Reliever",
-   "details": "Tablets or Caplets · 24 ct.",
-   "price": 7.99,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "8637f7132cef"
-  },
-  {
-   "name": "Cesar Dog Food",
-   "details": "Select Varieties · 3.5 oz.",
+   "name": "Rogelio Bueno Mole Mama Lycha",
+   "details": "Original • 8.25 oz. · 14 oz.",
    "price": 2.69,
    "deal": null,
    "unit": "each",
-   "page": 4,
+   "page": 3,
    "source": "In-store ad",
-   "productId": "6684d66728ad"
+   "productId": "96972b1823a4"
   },
   {
-   "name": "Stores",
-   "details": "",
-   "price": 2.99,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "7c5eae644dd8"
-  },
-  {
-   "name": "Detergent",
-   "details": "Original • 70 oz.",
-   "price": 2.5,
-   "deal": "2 for $5.00",
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "c958cc3fbf99"
-  },
-  {
-   "name": "Pepsi Soft",
-   "details": "Select Varieties",
-   "price": 3.33,
-   "deal": "3 for $9.99",
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "e9f3f526db2b"
-  },
-  {
-   "name": "Luvs Diapers",
-   "details": "Size 1-6 · 20-46 ct.",
-   "price": 6.99,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "0747035972b5"
-  },
-  {
-   "name": "Gatorade Sports Drinks",
-   "details": "Select Varieties · 28 oz. Btl.",
-   "price": 10.99,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "64b7d88a2505"
-  },
-  {
-   "name": "Monster Energy Drinks",
-   "details": "Select Varieties · 12 Pack 16 oz. Cans",
-   "price": 2.25,
-   "deal": "2 for $4.50",
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "a887d4807cf5"
-  },
-  {
-   "name": "Ponds Cream",
-   "details": "Select Varieties · 7 oz.",
-   "price": 5.99,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "2760c79e891d"
-  },
-  {
-   "name": "Lipton, Dole",
-   "details": "Select Varieties",
-   "price": 6.99,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "f537f3455f46"
-  },
-  {
-   "name": "Topo Chico Sabores",
-   "details": "Select Varieties · 8 Pack 12 oz. Cans",
-   "price": 5.99,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "fc92a2d6a4f1"
-  },
-  {
-   "name": "Corona, Modelo Especial or Dos Equis",
-   "details": "24 Pack 12 oz. Btls.",
-   "price": 35.99,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "b38ab5b2b904"
-  },
-  {
-   "name": "or Brisk",
-   "details": "Select Varieties · 20 oz. Btl.",
-   "price": 1.99,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "893a0a2b2457"
-  },
-  {
-   "name": "Arbor Mist Wine",
-   "details": "Select Varieties · 750 ml. Btl.",
-   "price": 5.99,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "fce1ba6f65f7"
-  },
-  {
-   "name": "Saba Feminine Pads",
-   "details": "Select Varieties · 14-18 ct.",
-   "price": 1.69,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "becbe489f778"
-  },
-  {
-   "name": "Essentials",
-   "details": "",
-   "price": 2.74,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "cc667cdfb735"
-  },
-  {
-   "name": "Corona Familiar, Victoria, Pacifico, Modelo Especial or Michelob Ultra or Famosa",
-   "details": "32 oz. Btls. · 33.8 oz. Btls.",
-   "price": 4.0,
-   "deal": "2 for $8.00",
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "0c3decca4909"
-  },
-  {
-   "name": "Celsius or Alani or C4 Energy Drinks",
-   "details": "Select Varieties • 12 oz. Can · Select Varieties • 16 oz. Can",
-   "price": 1.99,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "18fff61fbee6"
-  },
-  {
-   "name": "Michelob Ultra",
-   "details": "12 Pack 16 oz. · Aluminum Btls. or",
-   "price": 18.49,
-   "deal": null,
-   "unit": "each",
-   "page": 4,
-   "source": "In-store ad",
-   "productId": "e5ed519b046c"
-  },
-  {
-   "name": "Suave Shampoo or Conditioner",
-   "details": "Select Varieties • 22.5 oz.",
+   "name": "Nestle",
+   "details": "Original or Lite",
    "price": 2.49,
    "deal": null,
    "unit": "each",
-   "page": 4,
+   "page": 3,
    "source": "In-store ad",
-   "productId": "3fb690f2062a"
+   "productId": "55d98aa8bafb"
   },
   {
-   "name": "Radish Head Lettuce",
-   "details": "Fresh 1 Lb. Bag",
+   "name": "Totino’s Pizza Rolls",
+   "details": "Select Varieties · 50 ct.",
+   "price": 6.49,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "f71fc061cc28"
+  },
+  {
+   "name": "Mama Lycha Pound Cake or Nance",
+   "details": "21.6 oz. · 32 oz.",
+   "price": 2.29,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "e51f6073e2ee"
+  },
+  {
+   "name": "Corn on the Cob",
+   "details": "12 ct.",
+   "price": 3.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "d5d56ecd5405"
+  },
+  {
+   "name": "Pepsi, Manzanita Sol, Crush Orange or Mountain Dew Baja Blast",
+   "details": "355 ml. Btl.",
+   "price": 1.09,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "75140f876280"
+  },
+  {
+   "name": "Frito Lay Multipack",
+   "details": "Select Varieties · 10 ct.",
+   "price": 1.25,
+   "deal": "4 for $5.00",
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "60952cf548fd"
+  },
+  {
+   "name": "Sara Lee Half Loaf Breads",
+   "details": "Select Varieties · 12 oz.",
+   "price": 3.49,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "6ba9e6878739"
+  },
+  {
+   "name": "Quaker Old Fashioned or Quick Oats",
+   "details": "18 oz.",
+   "price": 15.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "26472f371a12"
+  },
+  {
+   "name": "Bush's Best Hominy",
+   "details": "White or Golden · 108 oz.",
+   "price": 5.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "e94bb970257c"
+  },
+  {
+   "name": "La Michoacana Ice Cream Bars Fruti Fresca Bars",
+   "details": "Select Varieties • 6 Pack · Select Varieties • 12-18 Pack",
+   "price": 1.5,
+   "deal": "2 for $3.00",
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "889a7c9fad47"
+  },
+  {
+   "name": "Campbell's Cream Soup",
+   "details": "Chicken, Mushroom · or Celery • 10.5 oz.",
+   "price": 4.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "9411cbadc3ed"
+  },
+  {
+   "name": "Frito Lay Lay's or Kettle Chips or Fritos Can Dips",
+   "details": "Select Varieties • 3.53-9.62 oz. · Select Varieties • 8.5-9 oz.",
+   "price": 2.5,
+   "deal": "2 for $5.00",
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "827ad0bb49c5"
+  },
+  {
+   "name": "Lycha Spices Mix",
+   "details": "4 oz.",
+   "price": 1.59,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "d67c743deb1c"
+  },
+  {
+   "name": "Oak Farms Egg Nog",
+   "details": "Half Gallon",
+   "price": 4.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "0ba6df5c3fad"
+  },
+  {
+   "name": "Sara Lee",
+   "details": "Select Varieties",
    "price": 2.99,
    "deal": null,
    "unit": "each",
-   "page": 4,
+   "page": 3,
    "source": "In-store ad",
-   "productId": "a7dd9155ca34"
+   "productId": "8b21dc5fe404"
   },
   {
-   "name": "Rancho La Gloria Margarita Wine Cocktail",
-   "details": "Ready to Drink · 750 ml. Btl.",
-   "price": 6.99,
-   "deal": null,
+   "name": "Hiland Half & Half",
+   "details": "Quart",
+   "price": 1.25,
+   "deal": "4 for $5.00",
    "unit": "each",
-   "page": 4,
+   "page": 3,
    "source": "In-store ad",
-   "productId": "a3d541721e31"
+   "productId": "9abf3b8cc802"
   },
   {
-   "name": "Ricola Cough Drops",
-   "details": "Select Varieties · 19-24 ct.",
-   "price": 2.59,
+   "name": "Coffee-Mate Creamer",
+   "details": "Select Varieties • 10.2-15 oz. · Original • 35.3 oz.",
+   "price": 7.99,
    "deal": null,
    "unit": "each",
-   "page": 4,
+   "page": 3,
    "source": "In-store ad",
-   "productId": "9ecc9e019898"
+   "productId": "a5e9151340ab"
+  },
+  {
+   "name": "Marie Callender’s Pies",
+   "details": "Select Varieties · 25.6-38 oz.",
+   "price": 3.69,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "df8f2a2d3a49"
+  },
+  {
+   "name": "Tony Chachere’s Injectables",
+   "details": "Select Varieties • 16-17 oz.",
+   "price": 3.49,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "91f91b6ce4d2"
+  },
+  {
+   "name": "Latin Fusion Fruit Juices Peñafiel Mineral Water or Sodas",
+   "details": "Select Varieties • 16.9 oz. Can · Select Varieties • 20.3 oz. Btl.",
+   "price": 1.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "48fa7b1531fa"
+  },
+  {
+   "name": "Homestyle Flour Tortillas",
+   "details": "20 ct.",
+   "price": 1.0,
+   "deal": "5 for $5.00",
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "45a30f4043c8"
+  },
+  {
+   "name": "Heluva Good Dip",
+   "details": "Select Varieties · 12 oz.",
+   "price": 2.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "30efb77e1530"
+  },
+  {
+   "name": "Cremosa Cookies",
+   "details": "10-11 oz.",
+   "price": 2.29,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "15ddf5619d27"
+  },
+  {
+   "name": "Dairy Pure Whipping",
+   "details": "Quart",
+   "price": 1.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "b52b936f7db4"
+  },
+  {
+   "name": "Mama Pacaya",
+   "details": "32 oz.",
+   "price": 5.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "4c4da4853137"
+  },
+  {
+   "name": "Mrs Baird's Large White Bread",
+   "details": "20 oz.",
+   "price": 5.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "23cffd42a8c1"
+  },
+  {
+   "name": "Sara Lee Classic Dinner Rolls",
+   "details": "12 ct.",
+   "price": 2.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "574bd0c4ffda"
+  },
+  {
+   "name": "Fruit Cocktail or Peaches",
+   "details": "30 oz. · Halves or Sliced · 29 oz.",
+   "price": 3.49,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "5483dbd6c238"
+  },
+  {
+   "name": "Kraft Cool Whip",
+   "details": "Select Varieties · 8 oz.",
+   "price": 1.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "f172bf2ff203"
+  },
+  {
+   "name": "Ellis",
+   "details": "Select Varieties",
+   "price": 3.0,
+   "deal": "2 for $6.00",
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "61895b097b91"
+  },
+  {
+   "name": "Lycha",
+   "details": "32 oz.",
+   "price": 4.89,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "2653e125fcd0"
+  },
+  {
+   "name": "Green Giant Nibblers Sister Schubert’s Rolls",
+   "details": "12 ct. · Select Varieties • 10-13 oz.",
+   "price": 3.49,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "be647ac63239"
+  },
+  {
+   "name": "LaLa Drinkable",
+   "details": "Select Varieties • 4 Pack",
+   "price": 1.5,
+   "deal": "2 for $3.00",
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "3f03b2eba536"
+  },
+  {
+   "name": "Flav-R-Pac Vegetables",
+   "details": "Select Varieties • 28 oz.",
+   "price": 2.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "a01c1db20643"
+  },
+  {
+   "name": "Great for Desserts",
+   "details": "",
+   "price": 4.99,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "c32d9fc8f24f"
+  },
+  {
+   "name": "Kraft Jet Puffed Marshmallows Libby’s Pumpkin Pie Filling Sugary Sam or Bruce’s Yams",
+   "details": "Original or Fruity Fun • 10 oz. · 15 oz. · 29 oz.",
+   "price": 1.49,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "189cec69e0e5"
+  },
+  {
+   "name": "Sunbeam Hamburger Buns Nature’s Own Perfectly Crafted Brioche Rolls",
+   "details": "Regular or Seeded • 8 ct. · 12 ct.",
+   "price": 1.79,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "0b3a3533999b"
+  },
+  {
+   "name": "Pies",
+   "details": "Select Varieties · 17-34 oz.",
+   "price": 3.79,
+   "deal": null,
+   "unit": "each",
+   "page": 3,
+   "source": "In-store ad",
+   "productId": "dbb8f020f499"
   },
   {
    "name": "Collard, Turnip or Mustard Greens",
@@ -2262,74 +1272,444 @@
    "productId": "8872ffb72393"
   },
   {
-   "name": "Purple Garlic",
+   "name": "Carrots",
+   "details": "",
+   "price": 0.75,
+   "deal": "4 for $3.00",
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "d9eb03572815"
+  },
+  {
+   "name": "Stores",
    "details": "",
    "price": 2.99,
    "deal": null,
    "unit": "each",
    "page": 4,
    "source": "In-store ad",
-   "productId": "184e255590ae"
+   "productId": "7c5eae644dd8"
   },
   {
-   "name": "Suavitel Liquid Fabric Softener",
-   "details": "Select Varieties · 100-105 oz.",
-   "price": 6.99,
+   "name": "Hefty Cups",
+   "details": "Select Varieties · 30-50 ct.",
+   "price": 8.99,
    "deal": null,
    "unit": "each",
    "page": 4,
    "source": "In-store ad",
-   "productId": "b81a3121311c"
+   "productId": "fb6c7ff55701"
   },
   {
-   "name": "Revlon Colorsilk Hair Dye",
-   "details": "Assorted Colors • 1 ct.",
+   "name": "Topo Chico Sabores Lipton Tea",
+   "details": "Select Varieties · 8 Pack 12 oz. Cans · 12 Pack 16.9 oz. Btls.",
    "price": 5.99,
    "deal": null,
    "unit": "each",
    "page": 4,
    "source": "In-store ad",
-   "productId": "b47f7eb65403"
+   "productId": "263ac801fce9"
   },
   {
-   "name": "White Potatoes",
-   "details": "Fresh",
+   "name": "Guajillo Peppers",
+   "details": "",
+   "price": 5.99,
+   "deal": null,
+   "unit": "lb",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "d98f06c7b6a8"
+  },
+  {
+   "name": "Toothbrush",
+   "details": "1 ct. • Select Varieties",
    "price": 1.5,
    "deal": "2 for $3.00",
    "unit": "each",
    "page": 4,
    "source": "In-store ad",
-   "productId": "c5a19d1d1c93"
+   "productId": "dbc1eba943f8"
   },
   {
-   "name": "Juice Carrots Purple Garlic",
+   "name": "Clamato Cocktail",
+   "details": "Picante or Original · 32 oz. Btl.",
+   "price": 3.0,
+   "deal": "2 for $6.00",
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "79bca2ec6642"
+  },
+  {
+   "name": "Axe Body Wash",
+   "details": "Select Varieties · 16 oz.",
+   "price": 7.29,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "6036e4193945"
+  },
+  {
+   "name": "Gatorade Sports Drinks",
+   "details": "Select Varieties · 8 Pack 20 oz. Btls.",
+   "price": 5.49,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "65c66c6005f8"
+  },
+  {
+   "name": "Reynolds Foil Sheets",
+   "details": "Pre-Cut Pop Up · 50 ct.",
+   "price": 2.5,
+   "deal": "2 for $5.00",
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "1c74cebc5886"
+  },
+  {
+   "name": "Gold Peak Tea",
+   "details": "Select Varieties · 59 oz.",
+   "price": 6.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "6d2b22772b2e"
+  },
+  {
+   "name": "Pepsi Soft Drinks",
+   "details": "Select Varieties · 2 Ltr. Btl.",
+   "price": 2.25,
+   "deal": "2 for $4.50",
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "779e8704a823"
+  },
+  {
+   "name": "Corn Husks",
+   "details": "",
+   "price": 5.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "aa2c614679b5"
+  },
+  {
+   "name": "Busch, Busch High Life",
+   "details": "18 Pack 12 oz. Cans",
+   "price": 12.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "d0fbd4a3f40c"
+  },
+  {
+   "name": "Speed Stick Deodorant",
+   "details": "Select Varieties • 3 oz.",
+   "price": 5.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "2778304eb9d3"
+  },
+  {
+   "name": "Niagara Water",
+   "details": "Gallon",
+   "price": 2.49,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "373590404abb"
+  },
+  {
+   "name": "Budweiser, Miller Lite",
+   "details": "24 Pack 12 oz. Cans or Btls.",
+   "price": 22.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "f08bb90e5ee2"
+  },
+  {
+   "name": "NyQuil or DayQuil Cold & Flu Relief",
+   "details": "Liquid • 8 oz. · or Capsules • 16 ct.",
+   "price": 7.49,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "5ecc432c0982"
+  },
+  {
+   "name": "Stella Rosa Wine",
+   "details": "Select Varieties · 750 ml.",
+   "price": 9.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "33cadef47094"
+  },
+  {
+   "name": "Head & Shoulders",
+   "details": "",
+   "price": 3.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "c2fe1607c06b"
+  },
+  {
+   "name": "Michelob Ultra Estrella Jalisco Corona Premier or Modelo Oro",
+   "details": "12 Pack 12 oz. Cans or Btls. · 12 Pack 12 oz. Btls. · 12 Pack 12 oz. Cans",
+   "price": 14.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "85a46d3a716c"
+  },
+  {
+   "name": "Florida Cologne",
+   "details": "7.5 oz.",
+   "price": 3.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "a0d7ad77f603"
+  },
+  {
+   "name": "Modelo Especial or Corona Extra Michelob Ultra",
+   "details": "24 Pack 12 oz. Cans · 30 Pack 12 oz. Cans",
+   "price": 30.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "7b7763e94ce7"
+  },
+  {
+   "name": "Hefty Plates or Bowls",
+   "details": "Select Varieties · 18-54 ct.",
+   "price": 2.0,
+   "deal": "2 for $4.00",
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "9b1e2ad405fd"
+  },
+  {
+   "name": "Frontera or Wine",
+   "details": "Select Varieties · 750 ml. Btl.",
+   "price": 3.79,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "8ad81eb8aa68"
+  },
+  {
+   "name": "Pepto Bismol",
+   "details": "Cherry or Original · 8 oz.",
+   "price": 2.29,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "e2d30a01e933"
+  },
+  {
+   "name": "Poblano Peppers",
+   "details": "Fresh",
+   "price": 2.49,
+   "deal": null,
+   "unit": "lb",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "a4c412f0898d"
+  },
+  {
+   "name": "Tomato",
+   "details": "Picante or Original",
+   "price": 2.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "eb69c3830c09"
+  },
+  {
+   "name": "Key Limes",
+   "details": "",
+   "price": 2.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "7b6e800281ff"
+  },
+  {
+   "name": "Drinks",
+   "details": "Select Varieties • 24 oz. Btl.",
+   "price": 1.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "81e229e8f35c"
+  },
+  {
+   "name": "Mandarins Head Lettuce",
+   "details": "Sweet & Juicy",
+   "price": 2.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "159f6dc5d5bf"
+  },
+  {
+   "name": "Roma Tomatoes",
+   "details": "Fresh",
+   "price": 2.79,
+   "deal": null,
+   "unit": "lb",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "defd34e2dadf"
+  },
+  {
+   "name": "Coca-Cola or Fanta Soft Drinks or Snapple Drinks",
+   "details": "Select Varieties • 2 Ltr. Btl. · Select Varieties • 64 oz. Btl.",
+   "price": 9.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "dd652f33ab0c"
+  },
+  {
+   "name": "Yellow Onions",
    "details": "Fresh",
    "price": 0.75,
    "deal": "4 for $2.99",
    "unit": "each",
    "page": 4,
    "source": "In-store ad",
-   "productId": "50b495fee281"
+   "productId": "e0954da7f245"
   },
   {
-   "name": "Roma Tomatoes Available Select Bud Light, Tecate, Tecate Light or Miller Lite",
-   "details": "Fresh · 12 Pack 12 oz. Cans or Btls.",
-   "price": 1.99,
-   "deal": null,
+   "name": "Bola Mangos",
+   "details": "Sweet Red",
+   "price": 1.5,
+   "deal": "2 for $3.00",
    "unit": "lb",
    "page": 4,
    "source": "In-store ad",
-   "productId": "46673f39eae0"
+   "productId": "b24d7c702b00"
   },
   {
-   "name": "Scott Comfort Soft Toilet Paper Scott Mega Roll",
-   "details": "Select Varieties · 12 Rolls · 6 Rolls",
+   "name": "Mexican Squash",
+   "details": "Fresh",
+   "price": 1.5,
+   "deal": "2 for $3.00",
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "e3e2a6061d88"
+  },
+  {
+   "name": "Ajax Liquid Dish Soap",
+   "details": "Select Varieties · 28 oz.",
+   "price": 7.49,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "66a9115f24a2"
+  },
+  {
+   "name": "Axe Body Spray",
+   "details": "Select Varieties • 2.9 oz.",
+   "price": 3.59,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "3ec400f458f8"
+  },
+  {
+   "name": "Kingsford Charcoal or Match Light",
+   "details": "Original • 16 Lbs. · 12 Lbs.",
+   "price": 10.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "00e02dcd7c69"
+  },
+  {
+   "name": "White Potatoes Purple Garlic",
+   "details": "Fresh · Lbs. For",
+   "price": 0.75,
+   "deal": "4 for $2.99",
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "01179a379451"
+  },
+  {
+   "name": "Gatorade Sports Drinks",
+   "details": "Select Varieties · 18 Pack 12 oz. Btls.",
    "price": 2.5,
    "deal": "2 for $5.00",
    "unit": "each",
    "page": 4,
    "source": "In-store ad",
-   "productId": "fa99b6c79f66"
+   "productId": "7c5420ed2b8c"
+  },
+  {
+   "name": "Mexican Onions",
+   "details": "Fresh Bunch",
+   "price": 0.75,
+   "deal": "4 for $2.99",
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "112a98585141"
+  },
+  {
+   "name": "Water",
+   "details": "7.5 oz.",
+   "price": 2.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "d014209c2a5b"
+  },
+  {
+   "name": "Coca-Cola Soft Drinks",
+   "details": "Select Varieties · 6 Pack 16.9 oz. Btls.",
+   "price": 1.99,
+   "deal": null,
+   "unit": "each",
+   "page": 4,
+   "source": "In-store ad",
+   "productId": "9294e8ea33d5"
   }
  ]
 }
